@@ -1,11 +1,11 @@
 {
   "bbec2434c095e76e1121eab5": {
-    "project_name": "Lido",
+    "project_name": "Lido Liquid Staking",
     "url": "https://lido.fi/",
-    "description": "DeFi protokolü. Kategori: Liquid Staking. TVL: $14,914,489,816. Chain: Multi-Chain. DeFiLlama symbol alanı: LDO.",
+    "description": "DeFi protokolü. Kategori: Liquid Staking. TVL: $13,559,652,726. Chain: Multi-Chain. DeFiLlama symbol alanı: LDO.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 14914489816,
+    "tvl_usd": 13559652726,
     "chain": "Multi-Chain",
     "category": "Liquid Staking",
     "defillama_symbol": "LDO",
@@ -14,7 +14,7 @@
       "page_ok": true,
       "resolved_url": "https://lido.fi/",
       "page_title": "Lido Liquid Staking",
-      "page_text": "Products Products stETH Secure and liquid ETH staking EarnETH Transparent, blue-chip DeFi rewards EarnUSD Transparent, onchain USD rewards Lido Lend New Security-First Lending stETH in the ecosystem Ledger Live Metamask OKX Safe Cow Swap Explore ecosystem How Lido Works Learn how Lido provides liquid ETH staking. Lido Multichain Get and use stETH across multiple chains and enjoy lower fees. EarnETH Transparent, blue-chip DeFi rewards EarnUSD Transparent, onchain USD rewards Institutional Staking Institutional staking stETH liquidity and utility for enterprises Integrations Fireblocks Copper.co BitGo Anchorage Taurus Explore all Custom solution Lido V3 enables tailored staking setups with validators of choice through stVaults platform. Contact us Node Operators Join the Node Operator set permissionlessly Community Staking Module Flexible validator setup stVaults Tailored setups for personalized staking Explore curated participation Curated Module Join as an independent Node Operator Simple DVT Run validators with others via SSV or Obol Curated Module v2 Enhanced flexibility for professional staking providers Resources Node Operator portal General protocol stats & metrics Lido operators VaNOM (Validator & Node Operator Metrics) Explore curated participation Lido DAO Join Lidoâs governance Research forum Proposals & discussions Off-chain votes Snapshot signaling votes On-chain votes Executable onchain decisions Dual Governance stETH dynamic timelock Framework Governance stack Delegation LEGO grants Decentralization scorecard Tracking Lidoâs progress toward decentralization. Read now Off-chain votes Snapshot signaling votes Builders Build on Lido SDK Docs Smart contracts stVaults Resources GitHub Audits Bug bounty Discord Token integration guide Learn how to integrate Lido's stETH or wstETH tokens into dApps or services. Start here Community Lido Contribute Join the Lido development effort Lido analytics hub Lido's Dune dashboards FAQ Frequently asked questions Resources Blog X Telegram Discord Help center Research forum Lido Poolside Community Call Check the latest Lido Poolside Community Calls for the latest insights. Explore previous calls FAQ Frequently asked questions Access on-chain increased reward opportunities. EarnUSD delivers access to USD-denominated reward strategies built around transparent asset selection, risk controls and reporting $1,966,054,931 rewards paid since 2020 Competitive rewards, deep liquidity Over $4M invested in security, including audits, bug bounties, and expert reviews Smoothing of CL and EL rewards across the largest Ethereum validator set User-friendly experience with low operational gas fees Exclusive use of ETH (stETH) for bonds and rewards Potential for increased rewards per ETH of staked capital compared to vanilla solo staking Key decisions require public votes by LDO token holders, ensuring accountability to both users and the wider Ethereum community Rewards may fluctuate and are influenced by factors outside the platformâs control, including changes to blockchain protocols and validator performance. Past performance does not guarantee future results. Rewards are not assured and depend on the specific rules and mechanisms established by each underlying blockchain network. Users should conduct their own research, seek professional advice, and ensure they understand the risks before participating.",
+      "page_text": "Products Products stETH Secure and liquid ETH staking EarnETH Transparent, blue-chip DeFi rewards EarnUSD Transparent, onchain USD rewards Lido Lend New Security-First Lending stETH in the ecosystem Ledger Live Metamask OKX Safe Cow Swap Explore ecosystem How Lido Works Learn how Lido provides liquid ETH staking. Lido Multichain Get and use stETH across multiple chains and enjoy lower fees. EarnETH Transparent, blue-chip DeFi rewards EarnUSD Transparent, onchain USD rewards Institutional Staking Institutional staking stETH liquidity and utility for enterprises Integrations Fireblocks Copper.co BitGo Anchorage Taurus Explore all Custom solution Lido V3 enables tailored staking setups with validators of choice through stVaults platform. Contact us Node Operators Join the Node Operator set permissionlessly Community Staking Module Flexible validator setup stVaults Tailored setups for personalized staking Explore curated participation Curated Module Join as an independent Node Operator Simple DVT Run validators with others via SSV or Obol Curated Module v2 Enhanced flexibility for professional staking providers Resources Node Operator portal General protocol stats & metrics Lido operators VaNOM (Validator & Node Operator Metrics) Explore curated participation Lido DAO Join Lidoâs governance Research forum Proposals & discussions Off-chain votes Snapshot signaling votes On-chain votes Executable onchain decisions Dual Governance stETH dynamic timelock Framework Governance stack Delegation LEGO grants Decentralization scorecard Tracking Lidoâs progress toward decentralization. Read now Off-chain votes Snapshot signaling votes Builders Build on Lido SDK Docs Smart contracts stVaults Resources GitHub Audits Bug bounty Discord Token integration guide Learn how to integrate Lido's stETH or wstETH tokens into dApps or services. Start here Community Lido Contribute Join the Lido development effort Lido analytics hub Lido's Dune dashboards FAQ Frequently asked questions Resources Blog X Telegram Discord Help center Research forum Lido Poolside Community Call Check the latest Lido Poolside Community Calls for the latest insights. Explore previous calls FAQ Frequently asked questions Access on-chain increased reward opportunities. EarnUSD delivers access to USD-denominated reward strategies built around transparent asset selection, risk controls and reporting $1,810,777,901 rewards paid since 2020 Competitive rewards, deep liquidity Over $4M invested in security, including audits, bug bounties, and expert reviews Smoothing of CL and EL rewards across the largest Ethereum validator set User-friendly experience with low operational gas fees Exclusive use of ETH (stETH) for bonds and rewards Potential for increased rewards per ETH of staked capital compared to vanilla solo staking Key decisions require public votes by LDO token holders, ensuring accountability to both users and the wider Ethereum community Rewards may fluctuate and are influenced by factors outside the platformâs control, including changes to blockchain protocols and validator performance. Past performance does not guarantee future results. Rewards are not assured and depend on the specific rules and mechanisms established by each underlying blockchain network. Users should conduct their own research, seek professional advice, and ensure they understand the risks before participating.",
       "links": [
         {
           "text": "",
@@ -423,10 +423,10 @@
   "89ebe8434e6da3a1a150e42e": {
     "project_name": "Aave V3",
     "url": "https://aave.com",
-    "description": "DeFi protokolü. Kategori: Lending. TVL: $13,528,627,483. Chain: Multi-Chain. DeFiLlama symbol alanı: AAVE.",
+    "description": "DeFi protokolü. Kategori: Lending. TVL: $12,691,097,640. Chain: Multi-Chain. DeFiLlama symbol alanı: AAVE.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 13528627483,
+    "tvl_usd": 12691097640,
     "chain": "Multi-Chain",
     "category": "Lending",
     "defillama_symbol": "AAVE",
@@ -714,10 +714,10 @@
   "f718172cd058d75b84e08c5e": {
     "project_name": "SSV Network",
     "url": "https://ssv.network/",
-    "description": "DeFi protokolü. Kategori: Staking Pool. TVL: $8,018,970,842. Chain: Ethereum. DeFiLlama symbol alanı: SSV.",
+    "description": "DeFi protokolü. Kategori: Staking Pool. TVL: $7,045,334,969. Chain: Ethereum. DeFiLlama symbol alanı: SSV.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 8018970842,
+    "tvl_usd": 7045334969,
     "chain": "Ethereum",
     "category": "Staking Pool",
     "defillama_symbol": "SSV",
@@ -1135,10 +1135,10 @@
   "d64b7e702db1a1a796f002d1": {
     "project_name": "Morpho Blue",
     "url": "https://app.morpho.org",
-    "description": "DeFi protokolü. Kategori: Lending. TVL: $8,519,194,742. Chain: Multi-Chain. DeFiLlama symbol alanı: MORPHO.",
+    "description": "DeFi protokolü. Kategori: Lending. TVL: $7,947,809,591. Chain: Multi-Chain. DeFiLlama symbol alanı: MORPHO.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 8519194742,
+    "tvl_usd": 7947809591,
     "chain": "Multi-Chain",
     "category": "Lending",
     "defillama_symbol": "MORPHO",
@@ -1147,7 +1147,7 @@
       "page_ok": true,
       "resolved_url": "https://app.morpho.org/vaults",
       "page_title": "Morpho Vaults",
-      "page_text": "Morpho Vaults Vaults Variable Rate Markets Fixed Rate Markets Portfolio Connect Connect Vaults Variable Rate Markets Portfolio Vaults Earn by depositing into curated Morpho vaults. Total Deposits $12,890,066,350 All vaults Network Asset Curator Advanced Sort by Deposits Network Vault Deposits Liquidity Exposure Curator APY Steakhouse USDG 555.02M USDG $554.91M 109.26M USDG $109.24M +11 Steakhouse Financial 3.58% Sentora x Spark RLUSD 500.00M RLUSD $499.98M 471.99M RLUSD $471.98M 0.12% Steakhouse High Yield USDC Edition 392.63M USDC $392.58M 237.11M USDC $237.08M +6 Steakhouse Financial 3.10% Paypal USD Main 323.79M PYUSD $323.60M 121.92M PYUSD $121.84M +3 Sentora 4.90% Grove x Steakhouse USDC 295.60M USDC $295.57M 247.96M USDC $247.93M Steakhouse Financial 3.99% Sentora RLUSD Main 253.48M RLUSD $253.47M 102.01M RLUSD $102.01M +2 Sentora 5.75% Gauntlet USDC Prime 183.39M USDC $183.37M 183.39M USDC $183.37M Gauntlet 4.00% Steakhouse Prime EURCV 151.00M EURCV $163.40M 113.22M EURCV $122.51M +1 Steakhouse Financial 3.00% Sentora PRIME Main 125.42M PYUSD $125.35M 16.62M PYUSD $16.61M Sentora 6.99% Steakhouse Prime USDC 125.29M USDC $125.28M 125.17M USDC $125.15M Steakhouse Financial 3.99% Steakhouse Prime USDC 108.63M USDC $108.62M 96.74M USDC $96.73M Steakhouse Financial 2.45% StableEarn Prime PYUSD 95.07M PYUSD $95.01M 17.47M PYUSD $17.46M Galaxy Curation 9.00% Galaxy USDC 80.10M USDC $80.09M 80.10M USDC $80.09M Galaxy Curation 0.36% Sentora Huma PST Main 79.03M PYUSD $78.98M 10.60M PYUSD $10.59M Sentora 8.51% Gauntlet USDC Prime 78.16M USDC $78.15M 77.13M USDC $77.12M Gauntlet 2.45% Keyrock Prime USDC 75.36M USDC $75.35M 75.36M USDC $75.35M Keyrock 0.05% Steakhouse Prime USDT 58.46M USDT $58.37M 14.62M USDT $14.59M Steakhouse Financial 5.59% Steakhouse USDG Pro 57.79M USDG $57.78M 11.91M USDG $11.91M Steakhouse Financial 6.98% Gauntlet USDG Premium 56.97M USDG $56.96M 12.62M USDG $12.62M Gauntlet 7.68% Sentora OUSD Main 53.27M OUSD $53.23M 53.27M OUSD $53.23M Sentora 3.59% Spark Blue Chip USDC 50.00M USDC $49.99M 4.96M USDC $4.96M SparkDAO 2.62% Spark Blue Chip USDT Vault 47.31M USDT $47.23M 8.28M USDT $8.27M SparkDAO 5.37% Wintermute USDC Select 40.70M USDC $40.69M 34.93M USDC $34.92M +4 Armitage by Wintermute 3.95% Steakhouse High Yield USDC 32.98M USDC $32.98M 15.73M USDC $15.73M +8 Steakhouse Financial 5.94% RockawayX USDC Yield 32.65M USDC $32.65M 21.49M USDC $21.48M +10 RockawayX 6.54% Osero x Gauntlet USDC Prime 25.06M USDC $25.06M 19.29M USDC $19.29M Gauntlet 4.05% Hyperithm USDC Apex 24.93M USDC $24.93M 6.92M USDC $6.92M +4 Hyperithm 7.12% Pendle Ecosystem USDC 24.65M USDC $24.64M 19.32M USDC $19.32M Armitage by Wintermute 6.44% sky.money USDT Savings 24.00M USDT $23.96M 2.10M USDT $2.09M Sky Money 7.51% (Deprecated) Sentora pathUSD 22.43M pathUSD $22.41M 22.43M pathUSD $22.41M Sentora < 0.01% Steakhouse Prime ETH 14.16k WETH $21.62M 3401.20 WETH $5.19M Steakhouse Financial 2.16% Gauntlet USDC Frontier 21.36M USDC $21.36M 11.23M USDC $11.23M +9 Gauntlet 5.85% KPK USDC Prime 20.22M USDC $20.21M 17.06M USDC $17.06M +3 KPK 3.05% KPK USDC Yield 19.64M USDC $19.63M 4.94M USDC $4.94M +1 KPK 6.13% Steakhouse Confidential Prime USDC 18.77M USDC $18.77M 18.77M USDC $18.77M Steakhouse Financial 2.45% Before you continue The Morpho App is a non-custodial interface operated by the Morpho Association to give you access to the Morpho protocols. Morpho Association does not hold your assets, does not provide financial advice, and is not a regulated financial institution. Using the protocols involves risks, including smart contract failures, oracle failures, and other risks . You may lose all the assets you supply or deposit. Before your first interaction, your wallet may ask you to approve smart contracts. Check each approval before you sign, because onchain transactions are irreversible. I agree to the Terms of Use & Privacy Policy , and confirm that I am not subject to sanctions, not located in a Restricted Territory, and responsible for making sure my use of the Morpho App is lawful where I am. Continue Documentation API MCP",
+      "page_text": "Morpho Vaults Vaults Variable Rate Markets Fixed Rate Markets Portfolio Connect Connect Vaults Variable Rate Markets Portfolio Vaults Earn by depositing into curated Morpho vaults. Total Deposits $11,879,331,085 All vaults Network Asset Curator Advanced Sort by Deposits Network Vault Deposits Liquidity Exposure Curator APY Steakhouse USDG 539.42M USDG $539.33M 94.53M USDG $94.52M +11 Steakhouse Financial 3.68% Sentora x Spark RLUSD 500.00M RLUSD $499.95M 479.39M RLUSD $479.34M 0.07% Steakhouse High Yield USDC Edition 378.42M USDC $378.37M 222.51M USDC $222.48M +6 Steakhouse Financial 3.10% Paypal USD Main 323.31M PYUSD $323.23M 136.91M PYUSD $136.87M +3 Sentora 4.73% Grove x Steakhouse USDC 298.31M USDC $298.26M 224.93M USDC $224.90M Steakhouse Financial 4.02% Sentora RLUSD Main 239.74M RLUSD $239.71M 100.88M RLUSD $100.87M +2 Sentora 5.66% Steakhouse Prime EURCV 150.83M EURCV $162.78M 116.03M EURCV $125.23M +1 Steakhouse Financial 3.00% Sentora PRIME Main 124.42M PYUSD $124.39M 13.91M PYUSD $13.91M Sentora 7.90% Gauntlet USDC Prime 109.43M USDC $109.42M 109.33M USDC $109.31M Gauntlet 4.01% Steakhouse Prime USDC 108.88M USDC $108.86M 108.73M USDC $108.71M Steakhouse Financial 4.01% Steakhouse Prime USDC 94.10M USDC $94.09M 83.21M USDC $83.20M Steakhouse Financial 2.27% StableEarn Prime PYUSD 91.33M PYUSD $91.30M 13.78M PYUSD $13.78M Galaxy Curation 8.99% Sentora Huma PST Main 85.51M PYUSD $85.49M 17.07M PYUSD $17.07M Sentora 7.02% Galaxy USDC 80.10M USDC $80.09M 80.10M USDC $80.09M Galaxy Curation 0.29% Keyrock Prime USDC 75.36M USDC $75.35M 75.36M USDC $75.35M Keyrock -0.14% Gauntlet USDC Prime 74.92M USDC $74.91M 70.23M USDC $70.22M Gauntlet 2.27% Steakhouse Prime USDT 59.98M USDT $59.88M 15.33M USDT $15.31M Steakhouse Financial 4.64% Steakhouse USDG Pro 55.82M USDG $55.81M 11.35M USDG $11.35M Steakhouse Financial 7.00% Gauntlet USDG Premium 53.67M USDG $53.66M 12.05M USDG $12.05M Gauntlet 7.71% Sentora OUSD Main 53.20M OUSD $53.15M 53.20M OUSD $53.15M Sentora 3.60% Spark Blue Chip USDC 50.00M USDC $49.99M 5.20M USDC $5.20M SparkDAO 2.53% Steakhouse High Yield USDC 31.85M USDC $31.84M 6.56M USDC $6.56M +8 Steakhouse Financial 16.55% RockawayX USDC Yield 26.02M USDC $26.01M 4.97M USDC $4.97M +10 RockawayX 23.71% Osero x Gauntlet USDC Prime 25.06M USDC $25.06M 25.06M USDC $25.06M Gauntlet 4.01% sky.money USDT Savings 23.68M USDT $23.64M 2.37M USDT $2.36M Sky Money 6.26% Wintermute USDC Select 23.09M USDC $23.08M 16.23M USDC $16.23M +4 Armitage by Wintermute 5.02% Hyperithm USDC Apex 22.65M USDC $22.65M 3.68M USDC $3.68M +4 Hyperithm 8.23% Pendle Ecosystem USDC 20.78M USDC $20.78M 1.48M USDC $1.48M Armitage by Wintermute 32.27% Steakhouse Prime ETH 14.59k WETH $20.59M 3791.27 WETH $5.34M Steakhouse Financial 2.20% KPK USDC Prime 20.21M USDC $20.20M 17.75M USDC $17.75M +3 KPK 2.73% Gauntlet USDC Frontier 19.55M USDC $19.54M 4.72M USDC $4.72M +9 Gauntlet 17.90% August USDC V2 18.93M USDC $18.92M 1.93M USDC $1.93M August Digital 7.24% Steakhouse Confidential Prime USDC 18.76M USDC $18.75M 18.76M USDC $18.75M Steakhouse Financial 2.27% KPK USDC Yield 18.73M USDC $18.72M 3.32M USDC $3.32M +1 KPK 8.87% StableEarn 17.88M USDT0 $17.85M 3.44M USDT0 $3.43M Gauntlet 6.39% Before you continue The Morpho App is a non-custodial interface operated by the Morpho Association to give you access to the Morpho protocols. Morpho Association does not hold your assets, does not provide financial advice, and is not a regulated financial institution. Using the protocols involves risks, including smart contract failures, oracle failures, and other risks . You may lose all the assets you supply or deposit. Before your first interaction, your wallet may ask you to approve smart contracts. Check each approval before you sign, because onchain transactions are irreversible. I agree to the Terms of Use & Privacy Policy , and confirm that I am not subject to sanctions, not located in a Restricted Territory, and responsible for making sure my use of the Morpho App is lawful where I am. Continue Documentation API MCP",
       "links": [
         {
           "text": "Vaults",
@@ -1185,12 +1185,12 @@
           "same_domain": true
         },
         {
-          "text": "555.02M USDG $554.91M",
+          "text": "539.42M USDG $539.33M",
           "url": "https://app.morpho.org/robinhood-chain/vault/0xBeEff033F34C046626B8D0A041844C5d1A5409dd/steakhouse-usdg",
           "same_domain": true
         },
         {
-          "text": "109.26M USDG $109.24M",
+          "text": "94.53M USDG $94.52M",
           "url": "https://app.morpho.org/robinhood-chain/vault/0xBeEff033F34C046626B8D0A041844C5d1A5409dd/steakhouse-usdg",
           "same_domain": true
         },
@@ -1205,7 +1205,7 @@
           "same_domain": true
         },
         {
-          "text": "3.58%",
+          "text": "3.68%",
           "url": "https://app.morpho.org/robinhood-chain/vault/0xBeEff033F34C046626B8D0A041844C5d1A5409dd/steakhouse-usdg",
           "same_domain": true
         },
@@ -1220,17 +1220,12 @@
           "same_domain": true
         },
         {
-          "text": "500.00M RLUSD $499.98M",
+          "text": "500.00M RLUSD $499.95M",
           "url": "https://app.morpho.org/ethereum/vault/0xFC8C624B6080a0a780583799f2A862DE936F6E22/sentora-x-spark-rlusd",
           "same_domain": true
         },
         {
-          "text": "471.99M RLUSD $471.98M",
-          "url": "https://app.morpho.org/ethereum/vault/0xFC8C624B6080a0a780583799f2A862DE936F6E22/sentora-x-spark-rlusd",
-          "same_domain": true
-        },
-        {
-          "text": "",
+          "text": "479.39M RLUSD $479.34M",
           "url": "https://app.morpho.org/ethereum/vault/0xFC8C624B6080a0a780583799f2A862DE936F6E22/sentora-x-spark-rlusd",
           "same_domain": true
         },
@@ -1240,7 +1235,12 @@
           "same_domain": true
         },
         {
-          "text": "0.12%",
+          "text": "",
+          "url": "https://app.morpho.org/ethereum/vault/0xFC8C624B6080a0a780583799f2A862DE936F6E22/sentora-x-spark-rlusd",
+          "same_domain": true
+        },
+        {
+          "text": "0.07%",
           "url": "https://app.morpho.org/ethereum/vault/0xFC8C624B6080a0a780583799f2A862DE936F6E22/sentora-x-spark-rlusd",
           "same_domain": true
         },
@@ -1255,12 +1255,12 @@
           "same_domain": true
         },
         {
-          "text": "392.63M USDC $392.58M",
+          "text": "378.42M USDC $378.37M",
           "url": "https://app.morpho.org/base/vault/0xbeeff2490FEffa212faC2f6553682C219E6a8845/steakhouse-high-yield-usdc-edition",
           "same_domain": true
         },
         {
-          "text": "237.11M USDC $237.08M",
+          "text": "222.51M USDC $222.48M",
           "url": "https://app.morpho.org/base/vault/0xbeeff2490FEffa212faC2f6553682C219E6a8845/steakhouse-high-yield-usdc-edition",
           "same_domain": true
         },
@@ -1290,12 +1290,12 @@
           "same_domain": true
         },
         {
-          "text": "323.79M PYUSD $323.60M",
+          "text": "323.31M PYUSD $323.23M",
           "url": "https://app.morpho.org/ethereum/vault/0xb576765fB15505433aF24FEe2c0325895C559FB2/paypal-usd-main",
           "same_domain": true
         },
         {
-          "text": "121.92M PYUSD $121.84M",
+          "text": "136.91M PYUSD $136.87M",
           "url": "https://app.morpho.org/ethereum/vault/0xb576765fB15505433aF24FEe2c0325895C559FB2/paypal-usd-main",
           "same_domain": true
         },
@@ -1310,7 +1310,7 @@
           "same_domain": true
         },
         {
-          "text": "4.90%",
+          "text": "4.73%",
           "url": "https://app.morpho.org/ethereum/vault/0xb576765fB15505433aF24FEe2c0325895C559FB2/paypal-usd-main",
           "same_domain": true
         },
@@ -1325,12 +1325,12 @@
           "same_domain": true
         },
         {
-          "text": "295.60M USDC $295.57M",
+          "text": "298.31M USDC $298.26M",
           "url": "https://app.morpho.org/base/vault/0xbeef0786756810478b88982DE00F3CD7fdB8e7c7/grove-x-steakhouse-usdc",
           "same_domain": true
         },
         {
-          "text": "247.96M USDC $247.93M",
+          "text": "224.93M USDC $224.90M",
           "url": "https://app.morpho.org/base/vault/0xbeef0786756810478b88982DE00F3CD7fdB8e7c7/grove-x-steakhouse-usdc",
           "same_domain": true
         },
@@ -1345,7 +1345,7 @@
           "same_domain": true
         },
         {
-          "text": "3.99%",
+          "text": "4.02%",
           "url": "https://app.morpho.org/base/vault/0xbeef0786756810478b88982DE00F3CD7fdB8e7c7/grove-x-steakhouse-usdc",
           "same_domain": true
         },
@@ -1360,12 +1360,12 @@
           "same_domain": true
         },
         {
-          "text": "253.48M RLUSD $253.47M",
+          "text": "239.74M RLUSD $239.71M",
           "url": "https://app.morpho.org/ethereum/vault/0x6dC58a0FdfC8D694e571DC59B9A52EEEa780E6bf/sentora-rlusd-main",
           "same_domain": true
         },
         {
-          "text": "102.01M RLUSD $102.01M",
+          "text": "100.88M RLUSD $100.87M",
           "url": "https://app.morpho.org/ethereum/vault/0x6dC58a0FdfC8D694e571DC59B9A52EEEa780E6bf/sentora-rlusd-main",
           "same_domain": true
         },
@@ -1380,43 +1380,8 @@
           "same_domain": true
         },
         {
-          "text": "5.75%",
+          "text": "5.66%",
           "url": "https://app.morpho.org/ethereum/vault/0x6dC58a0FdfC8D694e571DC59B9A52EEEa780E6bf/sentora-rlusd-main",
-          "same_domain": true
-        },
-        {
-          "text": "",
-          "url": "https://app.morpho.org/base/vault/0x050cE30b927Da55177A4914EC73480238BAD56f0/gauntlet-usdc-prime",
-          "same_domain": true
-        },
-        {
-          "text": "Gauntlet USDC Prime",
-          "url": "https://app.morpho.org/base/vault/0x050cE30b927Da55177A4914EC73480238BAD56f0/gauntlet-usdc-prime",
-          "same_domain": true
-        },
-        {
-          "text": "183.39M USDC $183.37M",
-          "url": "https://app.morpho.org/base/vault/0x050cE30b927Da55177A4914EC73480238BAD56f0/gauntlet-usdc-prime",
-          "same_domain": true
-        },
-        {
-          "text": "183.39M USDC $183.37M",
-          "url": "https://app.morpho.org/base/vault/0x050cE30b927Da55177A4914EC73480238BAD56f0/gauntlet-usdc-prime",
-          "same_domain": true
-        },
-        {
-          "text": "",
-          "url": "https://app.morpho.org/base/vault/0x050cE30b927Da55177A4914EC73480238BAD56f0/gauntlet-usdc-prime",
-          "same_domain": true
-        },
-        {
-          "text": "Gauntlet",
-          "url": "https://app.morpho.org/base/vault/0x050cE30b927Da55177A4914EC73480238BAD56f0/gauntlet-usdc-prime",
-          "same_domain": true
-        },
-        {
-          "text": "4.00%",
-          "url": "https://app.morpho.org/base/vault/0x050cE30b927Da55177A4914EC73480238BAD56f0/gauntlet-usdc-prime",
           "same_domain": true
         },
         {
@@ -1430,12 +1395,12 @@
           "same_domain": true
         },
         {
-          "text": "151.00M EURCV $163.40M",
+          "text": "150.83M EURCV $162.78M",
           "url": "https://app.morpho.org/ethereum/vault/0xbeef0C075Da5D01112AE5cF34d257074fB5DDB2f/steakhouse-prime-eurcv",
           "same_domain": true
         },
         {
-          "text": "113.22M EURCV $122.51M",
+          "text": "116.03M EURCV $125.23M",
           "url": "https://app.morpho.org/ethereum/vault/0xbeef0C075Da5D01112AE5cF34d257074fB5DDB2f/steakhouse-prime-eurcv",
           "same_domain": true
         },
@@ -1465,12 +1430,12 @@
           "same_domain": true
         },
         {
-          "text": "125.42M PYUSD $125.35M",
+          "text": "124.42M PYUSD $124.39M",
           "url": "https://app.morpho.org/ethereum/vault/0xC21b08C16458202593D4D9B26b9984Ee67b38BbD/sentora-prime-main",
           "same_domain": true
         },
         {
-          "text": "16.62M PYUSD $16.61M",
+          "text": "13.91M PYUSD $13.91M",
           "url": "https://app.morpho.org/ethereum/vault/0xC21b08C16458202593D4D9B26b9984Ee67b38BbD/sentora-prime-main",
           "same_domain": true
         },
@@ -1485,8 +1450,43 @@
           "same_domain": true
         },
         {
-          "text": "6.99%",
+          "text": "7.90%",
           "url": "https://app.morpho.org/ethereum/vault/0xC21b08C16458202593D4D9B26b9984Ee67b38BbD/sentora-prime-main",
+          "same_domain": true
+        },
+        {
+          "text": "",
+          "url": "https://app.morpho.org/base/vault/0x050cE30b927Da55177A4914EC73480238BAD56f0/gauntlet-usdc-prime",
+          "same_domain": true
+        },
+        {
+          "text": "Gauntlet USDC Prime",
+          "url": "https://app.morpho.org/base/vault/0x050cE30b927Da55177A4914EC73480238BAD56f0/gauntlet-usdc-prime",
+          "same_domain": true
+        },
+        {
+          "text": "109.43M USDC $109.42M",
+          "url": "https://app.morpho.org/base/vault/0x050cE30b927Da55177A4914EC73480238BAD56f0/gauntlet-usdc-prime",
+          "same_domain": true
+        },
+        {
+          "text": "109.33M USDC $109.31M",
+          "url": "https://app.morpho.org/base/vault/0x050cE30b927Da55177A4914EC73480238BAD56f0/gauntlet-usdc-prime",
+          "same_domain": true
+        },
+        {
+          "text": "",
+          "url": "https://app.morpho.org/base/vault/0x050cE30b927Da55177A4914EC73480238BAD56f0/gauntlet-usdc-prime",
+          "same_domain": true
+        },
+        {
+          "text": "Gauntlet",
+          "url": "https://app.morpho.org/base/vault/0x050cE30b927Da55177A4914EC73480238BAD56f0/gauntlet-usdc-prime",
+          "same_domain": true
+        },
+        {
+          "text": "4.01%",
+          "url": "https://app.morpho.org/base/vault/0x050cE30b927Da55177A4914EC73480238BAD56f0/gauntlet-usdc-prime",
           "same_domain": true
         },
         {
@@ -1500,12 +1500,12 @@
           "same_domain": true
         },
         {
-          "text": "125.29M USDC $125.28M",
+          "text": "108.88M USDC $108.86M",
           "url": "https://app.morpho.org/base/vault/0xbeef0e0834849aCC03f0089F01f4F1Eeb06873C9/steakhouse-prime-usdc",
           "same_domain": true
         },
         {
-          "text": "125.17M USDC $125.15M",
+          "text": "108.73M USDC $108.71M",
           "url": "https://app.morpho.org/base/vault/0xbeef0e0834849aCC03f0089F01f4F1Eeb06873C9/steakhouse-prime-usdc",
           "same_domain": true
         },
@@ -1520,7 +1520,7 @@
           "same_domain": true
         },
         {
-          "text": "3.99%",
+          "text": "4.01%",
           "url": "https://app.morpho.org/base/vault/0xbeef0e0834849aCC03f0089F01f4F1Eeb06873C9/steakhouse-prime-usdc",
           "same_domain": true
         },
@@ -1535,12 +1535,12 @@
           "same_domain": true
         },
         {
-          "text": "108.63M USDC $108.62M",
+          "text": "94.10M USDC $94.09M",
           "url": "https://app.morpho.org/ethereum/vault/0xbeef088055857739C12CD3765F20b7679Def0f51/steakhouse-prime-usdc",
           "same_domain": true
         },
         {
-          "text": "96.74M USDC $96.73M",
+          "text": "83.21M USDC $83.20M",
           "url": "https://app.morpho.org/ethereum/vault/0xbeef088055857739C12CD3765F20b7679Def0f51/steakhouse-prime-usdc",
           "same_domain": true
         },
@@ -1556,10 +1556,10 @@
   "3a03d1670fa23bb7731527a8": {
     "project_name": "EigenCloud",
     "url": "https://www.eigencloud.xyz",
-    "description": "DeFi protokolü. Kategori: Restaking. TVL: $3,847,437,171. Chain: Ethereum. DeFiLlama symbol alanı: EIGEN.",
+    "description": "DeFi protokolü. Kategori: Restaking. TVL: $3,450,804,079. Chain: Ethereum. DeFiLlama symbol alanı: EIGEN.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 3847437171,
+    "tvl_usd": 3450804079,
     "chain": "Ethereum",
     "category": "Restaking",
     "defillama_symbol": "EIGEN",
@@ -1792,10 +1792,10 @@
   "2bae530ead744b9f1fd07aa0": {
     "project_name": "Sky Lending",
     "url": "https://app.sky.money/",
-    "description": "DeFi protokolü. Kategori: CDP. TVL: $3,593,578,258. Chain: Ethereum. DeFiLlama symbol alanı: SKY.",
+    "description": "DeFi protokolü. Kategori: CDP. TVL: $3,478,346,802. Chain: Ethereum. DeFiLlama symbol alanı: SKY.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 3593578258,
+    "tvl_usd": 3478346802,
     "chain": "Ethereum",
     "category": "CDP",
     "defillama_symbol": "SKY",
@@ -1812,10 +1812,10 @@
   "c73e3291d161004a5162f23c": {
     "project_name": "SparkLend",
     "url": "https://spark.finance/",
-    "description": "DeFi protokolü. Kategori: Lending. TVL: $2,885,662,941. Chain: Multi-Chain. DeFiLlama symbol alanı: SPK.",
+    "description": "DeFi protokolü. Kategori: Lending. TVL: $2,594,879,701. Chain: Multi-Chain. DeFiLlama symbol alanı: SPK.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 2885662941,
+    "tvl_usd": 2594879701,
     "chain": "Multi-Chain",
     "category": "Lending",
     "defillama_symbol": "SPK",
@@ -2233,10 +2233,10 @@
   "2753092602060976bf7b69f3": {
     "project_name": "ether.fi Stake",
     "url": "https://www.ether.fi",
-    "description": "DeFi protokolü. Kategori: Liquid Staking. TVL: $2,972,653,207. Chain: Multi-Chain. DeFiLlama symbol alanı: ETHFI.",
+    "description": "DeFi protokolü. Kategori: Liquid Staking. TVL: $2,697,962,690. Chain: Multi-Chain. DeFiLlama symbol alanı: ETHFI.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 2972653207,
+    "tvl_usd": 2697962690,
     "chain": "Multi-Chain",
     "category": "Liquid Staking",
     "defillama_symbol": "ETHFI",
@@ -2253,10 +2253,10 @@
   "8cd1a96d90eec8d448bd0ffc": {
     "project_name": "Ethena USDe",
     "url": "https://www.app.ethena.fi/join/3y20d",
-    "description": "DeFi protokolü. Kategori: Basis Trading. TVL: $4,694,302,562. Chain: Ethereum. DeFiLlama symbol alanı: ENA.",
+    "description": "DeFi protokolü. Kategori: Basis Trading. TVL: $4,650,944,733. Chain: Ethereum. DeFiLlama symbol alanı: ENA.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 4694302562,
+    "tvl_usd": 4650944733,
     "chain": "Ethereum",
     "category": "Basis Trading",
     "defillama_symbol": "ENA",
@@ -2374,10 +2374,10 @@
   "fa3e1730ca0d31e7778b017a": {
     "project_name": "JustLend V1",
     "url": "https://justlend.org/",
-    "description": "DeFi protokolü. Kategori: Lending. TVL: $2,662,926,162. Chain: Tron. DeFiLlama symbol alanı: JST.",
+    "description": "DeFi protokolü. Kategori: Lending. TVL: $2,504,218,664. Chain: Tron. DeFiLlama symbol alanı: JST.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 2662926162,
+    "tvl_usd": 2504218664,
     "chain": "Tron",
     "category": "Lending",
     "defillama_symbol": "JST",
@@ -2414,10 +2414,10 @@
   "69473f896eddc413c202a826": {
     "project_name": "Arbitrum Bridge",
     "url": "https://portal.arbitrum.io/bridge",
-    "description": "DeFi protokolü. Kategori: Canonical Bridge. TVL: $2,479,934,417. Chain: Ethereum. DeFiLlama symbol alanı: ARB.",
+    "description": "DeFi protokolü. Kategori: Canonical Bridge. TVL: $2,312,620,256. Chain: Ethereum. DeFiLlama symbol alanı: ARB.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 2479934417,
+    "tvl_usd": 2312620256,
     "chain": "Ethereum",
     "category": "Canonical Bridge",
     "defillama_symbol": "ARB",
@@ -2875,10 +2875,10 @@
   "e421b739f71cd6a31a223798": {
     "project_name": "Steakhouse Financial",
     "url": "https://www.steakhouse.financial/",
-    "description": "DeFi protokolü. Kategori: Risk Curators. TVL: $2,237,387,858. Chain: Multi-Chain. DeFiLlama symbol alanı: -.",
+    "description": "DeFi protokolü. Kategori: Risk Curators. TVL: $2,172,314,234. Chain: Multi-Chain. DeFiLlama symbol alanı: -.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 2237387858,
+    "tvl_usd": 2172314234,
     "chain": "Multi-Chain",
     "category": "Risk Curators",
     "defillama_symbol": "-",
@@ -3231,10 +3231,10 @@
   "6ae4fc2e470f87aed30b786e": {
     "project_name": "Maple",
     "url": "https://www.maple.finance",
-    "description": "DeFi protokolü. Kategori: Lending. TVL: $1,640,569,699. Chain: Multi-Chain. DeFiLlama symbol alanı: SYRUP.",
+    "description": "DeFi protokolü. Kategori: Lending. TVL: $1,535,758,249. Chain: Multi-Chain. DeFiLlama symbol alanı: SYRUP.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 1640569699,
+    "tvl_usd": 1535758249,
     "chain": "Multi-Chain",
     "category": "Lending",
     "defillama_symbol": "SYRUP",
@@ -3587,10 +3587,10 @@
   "4dff1441761a369352b60158": {
     "project_name": "Polygon Bridge",
     "url": "https://polygon.technology/",
-    "description": "DeFi protokolü. Kategori: Canonical Bridge. TVL: $1,992,271,318. Chain: Ethereum. DeFiLlama symbol alanı: POL.",
+    "description": "DeFi protokolü. Kategori: Canonical Bridge. TVL: $1,932,896,934. Chain: Ethereum. DeFiLlama symbol alanı: POL.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 1992271318,
+    "tvl_usd": 1932896934,
     "chain": "Ethereum",
     "category": "Canonical Bridge",
     "defillama_symbol": "POL",
@@ -4008,10 +4008,10 @@
   "10a5f9ca1d39ae9637f9cc2e": {
     "project_name": "Base Bridge",
     "url": "https://docs.base.org/base-chain/network-information/bridges-mainnet",
-    "description": "DeFi protokolü. Kategori: Canonical Bridge. TVL: $2,327,194,391. Chain: Ethereum. DeFiLlama symbol alanı: -.",
+    "description": "DeFi protokolü. Kategori: Canonical Bridge. TVL: $2,124,218,444. Chain: Ethereum. DeFiLlama symbol alanı: -.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 2327194391,
+    "tvl_usd": 2124218444,
     "chain": "Ethereum",
     "category": "Canonical Bridge",
     "defillama_symbol": "-",
@@ -5086,10 +5086,10 @@
   "bc656abe0689547db8c133d0": {
     "project_name": "Sentora Curator",
     "url": "https://sentora.com/",
-    "description": "DeFi protokolü. Kategori: Risk Curators. TVL: $2,583,276,406. Chain: Multi-Chain. DeFiLlama symbol alanı: -.",
+    "description": "DeFi protokolü. Kategori: Risk Curators. TVL: $2,482,714,498. Chain: Multi-Chain. DeFiLlama symbol alanı: -.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 2583276406,
+    "tvl_usd": 2482714498,
     "chain": "Multi-Chain",
     "category": "Risk Curators",
     "defillama_symbol": "-",
@@ -5507,10 +5507,10 @@
   "37fff156c482e9697561f2d0": {
     "project_name": "Grove Finance",
     "url": "https://data.grove.finance/",
-    "description": "DeFi protokolü. Kategori: Onchain Capital Allocator. TVL: $809,608,820. Chain: Multi-Chain. DeFiLlama symbol alanı: GROVE.",
+    "description": "DeFi protokolü. Kategori: Onchain Capital Allocator. TVL: $860,560,757. Chain: Multi-Chain. DeFiLlama symbol alanı: GROVE.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 809608820,
+    "tvl_usd": 860560757,
     "chain": "Multi-Chain",
     "category": "Onchain Capital Allocator",
     "defillama_symbol": "GROVE",
@@ -5653,10 +5653,10 @@
   "8d7e961a9a4846e141713bb7": {
     "project_name": "PancakeSwap AMM",
     "url": "https://pancakeswap.finance/",
-    "description": "DeFi protokolü. Kategori: Dexs. TVL: $1,075,211,264. Chain: Multi-Chain. DeFiLlama symbol alanı: CAKE.",
+    "description": "DeFi protokolü. Kategori: Dexs. TVL: $1,018,080,105. Chain: Multi-Chain. DeFiLlama symbol alanı: CAKE.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 1075211264,
+    "tvl_usd": 1018080105,
     "chain": "Multi-Chain",
     "category": "Dexs",
     "defillama_symbol": "CAKE",
@@ -6094,10 +6094,10 @@
   "41e3a5ed0824daf472e01394": {
     "project_name": "Veda",
     "url": "https://veda.tech",
-    "description": "DeFi protokolü. Kategori: Onchain Capital Allocator. TVL: $1,299,261,191. Chain: Multi-Chain. DeFiLlama symbol alanı: -.",
+    "description": "DeFi protokolü. Kategori: Onchain Capital Allocator. TVL: $1,214,463,718. Chain: Multi-Chain. DeFiLlama symbol alanı: -.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 1299261191,
+    "tvl_usd": 1214463718,
     "chain": "Multi-Chain",
     "category": "Onchain Capital Allocator",
     "defillama_symbol": "-",
@@ -6430,10 +6430,10 @@
   "50d71da7b01bb81897a5d57a": {
     "project_name": "Gauntlet",
     "url": "https://www.gauntlet.xyz",
-    "description": "DeFi protokolü. Kategori: Risk Curators. TVL: $1,410,611,824. Chain: Multi-Chain. DeFiLlama symbol alanı: -.",
+    "description": "DeFi protokolü. Kategori: Risk Curators. TVL: $1,366,431,165. Chain: Multi-Chain. DeFiLlama symbol alanı: -.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 1410611824,
+    "tvl_usd": 1366431165,
     "chain": "Multi-Chain",
     "category": "Risk Curators",
     "defillama_symbol": "-",
@@ -6836,10 +6836,10 @@
   "5b20346afda2521e88d0512f": {
     "project_name": "Uniswap V3",
     "url": "https://app.uniswap.org/",
-    "description": "DeFi protokolü. Kategori: Dexs. TVL: $1,159,951,932. Chain: Multi-Chain. DeFiLlama symbol alanı: UNI.",
+    "description": "DeFi protokolü. Kategori: Dexs. TVL: $1,050,321,533. Chain: Multi-Chain. DeFiLlama symbol alanı: UNI.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 1159951932,
+    "tvl_usd": 1050321533,
     "chain": "Multi-Chain",
     "category": "Dexs",
     "defillama_symbol": "UNI",
@@ -6856,10 +6856,10 @@
   "a18eb15dd2b3f528e1e5d966": {
     "project_name": "Sanctum Validator LSTs",
     "url": "https://www.sanctum.so",
-    "description": "DeFi protokolü. Kategori: Liquid Staking. TVL: $1,058,586,683. Chain: Solana. DeFiLlama symbol alanı: SANC.",
+    "description": "DeFi protokolü. Kategori: Liquid Staking. TVL: $800,452,718. Chain: Solana. DeFiLlama symbol alanı: SANC.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 1058586683,
+    "tvl_usd": 800452718,
     "chain": "Solana",
     "category": "Liquid Staking",
     "defillama_symbol": "SANC",
@@ -7443,10 +7443,10 @@
   "73d73004964d30708c8e65be": {
     "project_name": "Compound V3",
     "url": "https://www.compound.xyz/",
-    "description": "DeFi protokolü. Kategori: Lending. TVL: $942,323,747. Chain: Multi-Chain. DeFiLlama symbol alanı: COMP.",
+    "description": "DeFi protokolü. Kategori: Lending. TVL: $882,496,178. Chain: Multi-Chain. DeFiLlama symbol alanı: COMP.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 942323747,
+    "tvl_usd": 882496178,
     "chain": "Multi-Chain",
     "category": "Lending",
     "defillama_symbol": "COMP",
@@ -7824,10 +7824,10 @@
   "fddc23d4cc0c216877b596c8": {
     "project_name": "Kamino Lend",
     "url": "https://kamino.com/",
-    "description": "DeFi protokolü. Kategori: Lending. TVL: $1,040,757,531. Chain: Solana. DeFiLlama symbol alanı: KMNO.",
+    "description": "DeFi protokolü. Kategori: Lending. TVL: $988,008,030. Chain: Solana. DeFiLlama symbol alanı: KMNO.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 1040757531,
+    "tvl_usd": 988008030,
     "chain": "Solana",
     "category": "Lending",
     "defillama_symbol": "KMNO",
@@ -7836,7 +7836,7 @@
       "page_ok": true,
       "resolved_url": "https://kamino.com/home",
       "page_title": "Portfolio | Kamino Finance",
-      "page_text": "Portfolio | Kamino Finance Home Earn Borrow Multiply Assets Swap Search Chat with support Connect Wallet Search vaults, markets, tokens… Ctrl+K Connect Wallet You’re using the new Kamino . We’d love to hear your feedback. Legacy version Share feedback Home Take control of your wealth Add funds to start growing your portfolio. Earn, invest, and borrow — all from one place. Connect wallet Featured opportunities Earn interest on your cash Borrow against your holdings Boost your yield with Multiply Learn what you can do on Kamino Knowledge Base Get liquidity without selling your assets Borrow cash against what you own, and keep it earning. Generate income on your cash Put idle assets to work through managed vault strategies. Trade any asset, in a click Exchange supported assets without leaving the Kamino app. Swap Sell 0 Buy 0 Swap Risk dashboard Security Terms Privacy policy Home Earn Borrow Multiply Assets Swap Featured opportunities Earn interest on your cash 10.23% APY Borrow against your holdings From 4.88% APY Boost your yield with Multiply Up to 35.01% APY",
+      "page_text": "Portfolio | Kamino Finance Home Earn Borrow Multiply Assets Swap Search Chat with support Connect Wallet Search vaults, markets, tokens… Ctrl+K Connect Wallet You’re using the new Kamino . We’d love to hear your feedback. Legacy version Share feedback Home Take control of your wealth Add funds to start growing your portfolio. Earn, invest, and borrow — all from one place. Connect wallet Featured opportunities Earn interest on your cash Borrow against your holdings Boost your yield with Multiply Learn what you can do on Kamino Knowledge Base Get liquidity without selling your assets Borrow cash against what you own, and keep it earning. Generate income on your cash Put idle assets to work through managed vault strategies. Trade any asset, in a click Exchange supported assets without leaving the Kamino app. Swap Sell 0 Buy 0 Swap Risk dashboard Security Terms Privacy policy Home Earn Borrow Multiply Assets Swap Featured opportunities Earn interest on your cash 10.13% APY Borrow against your holdings From 4.22% APY Boost your yield with Multiply Up to 35.56% APY",
       "links": [
         {
           "text": "",
@@ -7995,10 +7995,10 @@
   "323d290b9116f0d8f4e195d8": {
     "project_name": "Rocket Pool",
     "url": "https://rocketpool.net",
-    "description": "DeFi protokolü. Kategori: Liquid Staking. TVL: $736,579,876. Chain: Ethereum. DeFiLlama symbol alanı: RPL.",
+    "description": "DeFi protokolü. Kategori: Liquid Staking. TVL: $668,122,590. Chain: Ethereum. DeFiLlama symbol alanı: RPL.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 736579876,
+    "tvl_usd": 668122590,
     "chain": "Ethereum",
     "category": "Liquid Staking",
     "defillama_symbol": "RPL",
@@ -8015,10 +8015,10 @@
   "259d171d2ec811146d393648": {
     "project_name": "Curve DEX",
     "url": "https://curve.finance",
-    "description": "DeFi protokolü. Kategori: Dexs. TVL: $922,627,827. Chain: Multi-Chain. DeFiLlama symbol alanı: CRV.",
+    "description": "DeFi protokolü. Kategori: Dexs. TVL: $882,702,337. Chain: Multi-Chain. DeFiLlama symbol alanı: CRV.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 922627827,
+    "tvl_usd": 882702337,
     "chain": "Multi-Chain",
     "category": "Dexs",
     "defillama_symbol": "CRV",
@@ -8035,10 +8035,10 @@
   "54b5b49a9d0a629815c6c60f": {
     "project_name": "Venus Core Pool",
     "url": "https://app.venus.io/#/core-pool",
-    "description": "DeFi protokolü. Kategori: Lending. TVL: $805,800,889. Chain: Multi-Chain. DeFiLlama symbol alanı: XVS.",
+    "description": "DeFi protokolü. Kategori: Lending. TVL: $735,811,380. Chain: Multi-Chain. DeFiLlama symbol alanı: XVS.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 805800889,
+    "tvl_usd": 735811380,
     "chain": "Multi-Chain",
     "category": "Lending",
     "defillama_symbol": "XVS",
@@ -8055,10 +8055,10 @@
   "69f6f007ea553e15a4ecafcd": {
     "project_name": "USDD",
     "url": "https://usdd.io/",
-    "description": "DeFi protokolü. Kategori: CDP. TVL: $868,312,860. Chain: Multi-Chain. DeFiLlama symbol alanı: -.",
+    "description": "DeFi protokolü. Kategori: CDP. TVL: $755,666,939. Chain: Multi-Chain. DeFiLlama symbol alanı: -.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 868312860,
+    "tvl_usd": 755666939,
     "chain": "Multi-Chain",
     "category": "CDP",
     "defillama_symbol": "-",
@@ -8075,10 +8075,10 @@
   "745872d9f0f9c6868958d125": {
     "project_name": "Pendle V2",
     "url": "https://pendle.finance/",
-    "description": "DeFi protokolü. Kategori: Yield. TVL: $732,335,317. Chain: Multi-Chain. DeFiLlama symbol alanı: PENDLE.",
+    "description": "DeFi protokolü. Kategori: Yield. TVL: $721,538,177. Chain: Multi-Chain. DeFiLlama symbol alanı: PENDLE.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 732335317,
+    "tvl_usd": 721538177,
     "chain": "Multi-Chain",
     "category": "Yield",
     "defillama_symbol": "PENDLE",
@@ -8607,10 +8607,10 @@
   "641c6e620f49c3b3f1c2383d": {
     "project_name": "Concrete",
     "url": "https://app.concrete.xyz",
-    "description": "DeFi protokolü. Kategori: Onchain Capital Allocator. TVL: $931,983,186. Chain: Multi-Chain. DeFiLlama symbol alanı: CT.",
+    "description": "DeFi protokolü. Kategori: Onchain Capital Allocator. TVL: $852,638,877. Chain: Multi-Chain. DeFiLlama symbol alanı: CT.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 931983186,
+    "tvl_usd": 852638877,
     "chain": "Multi-Chain",
     "category": "Onchain Capital Allocator",
     "defillama_symbol": "CT",
@@ -8619,7 +8619,7 @@
       "page_ok": true,
       "resolved_url": "https://app.concrete.xyz/earn",
       "page_title": "Earn | Concrete",
-      "page_text": "Earn | Concrete Earn Earn Institutional Portfolio Earn Institutional Portfolio You are accessing our products and services from a restricted jurisdiction. We do not allow access from certain jurisdictions including locations subject to sanctions restrictions and other jurisdictions where our services are ineligible for use. For more information, see our Terms of Use . If you think this is an error, try refreshing the page or contacting support . The CT Token is Here The CT Token has launched and is available to claim on concretefoundation.xyz Claim CT Stake CT Deposits $965.7M Total value of deposits for all live Concrete Vaults. Volume $26.21B The value of all deposits, transfers and withdrawals Depositors 54.01K Total depositors into Concrete vaults. Live Concrete and partner curated Web3 protocols and decentralised finance strategies. Featured USDT 8.93% APY WBTC 2.23% APY USDC 11.58% APY USD1 8% APY Stake CT TVL TVL: Total Value Locked, the total amount held in the vault. 2.67M CT Points Points are the rewards for this vault Concrete Points Vault Token The token you receive representing your deposit in the vault. sCT Vault Address The unique vault identifier on the blockchain 0x27a7...9079 Ethereum Withdrawal Token CT Wallet Setup Fordefi secures each vault with a dedicated, policy‑controlled wallet that requires approved signers and enforced transaction rules for every on‑chain action. Fordefi Curator The custodian and operator of the vault Concrete Audited For a full list of audits, see our documentation article on Audits Halborn, Cantina More Concrete DeFi USDT TVL TVL: Total Value Locked, the total amount held in the vault, valued in USD. $2.58M Live APY Live APY is a position weighted average of reported APYs. 8.93% + points Live APY 8.93% Concrete Points 7 Day Live APY 7-Day live APY is a position weighted average of reported APYs over the trailing 7 days. 8.75% Total Volume The value of all deposits, transfers and withdrawals $ 4.53B Vault Token The token you receive representing your deposit in the vault. ctDefiUSDT Vault Address The unique vault identifier on the blockchain 0x0e60...251e Ethereum Withdrawal Token USDT Wallet Setup Fordefi secures each vault with a dedicated, policy‑controlled wallet that requires approved signers and enforced transaction rules for every on‑chain action. Fordefi Curator The custodian and operator of the vault Concrete Audited For a full list of audits, see our documentation article on Audits Halborn, Cantina More WBTC Vault TVL TVL: Total Value Locked, the total amount held in the vault, valued in USD. $2M Live APY Live APY is a position weighted average of reported APYs. 2.23% + points Live APY 2.23% Concrete Points 7 Day Live APY 7-Day live APY is a position weighted average of reported APYs over the trailing 7 days. 2.09% Total Volume The value of all deposits, transfers and withdrawals $ 74.1M Vault Token The token you receive representing your deposit in the vault. ctWBTC Vault Address The unique vault identifier on the blockchain 0xf72b...a1c4 Ethereum Withdrawal Token WBTC Wallet Setup The vault’s privileged keys are secured through Fireblocks using MPC-CMP. Roles, approval quorums and transaction policies govern transactions using those keys. Fireblocks Curator The custodian and operator of the vault Concrete Audited For a full list of audits, see our documentation article on Audits Halborn, Code4rena, Zellic More Concrete Frontier TVL TVL: Total Value Locked, the total amount held in the vault, valued in USD. $39.5K Live APY Live APY is a position weighted average of reported APYs. 11.58% Live APY 11.58% 7 Day Live APY 7-Day live APY is a position weighted average of reported APYs over the trailing 7 days. 10.86% Total Volume The value of all deposits, transfers and withdrawals $ 8.60M Vault Token The token you receive representing your deposit in the vault. ctFrontierUSDC Vault Address The unique vault identifier on the blockchain 0xe72d...fb88 Ethereum Withdrawal Token USDC Wallet Setup The vault’s privileged keys are secured through Fireblocks using MPC-CMP. Roles, approval quorums and transaction policies govern transactions using those keys. Fireblocks Curator The custodian and operator of the vault Concrete Audited For a full list of audits, see our documentation article on Audits Halborn, Cantina More RWA USD1 TVL TVL: Total Value Locked, the total amount held in the vault, valued in USD. $28.6M Target APY Target APY is the APY this vault aims to achieve. 8% Target APY 8% Total Volume The value of all deposits, transfers and withdrawals $ 55.9M Curator The custodian and operator of the vault Concrete Network The blockchain which this vault operates on Ethereum Auditors Halborn Permissioned This vault requires permission in order to participate. More Epoch Finance TVL TVL: Total Value Locked, the total amount held in the vault, valued in USD. $43M Total Volume The value of all deposits, transfers and withdrawals $ 126M Curator The custodian and operator of the vault Concrete Network The blockchain which this vault operates on Ethereum Permissioned This vault requires permission in order to participate. More WeETH Vault TVL TVL: Total Value Locked, the total amount held in the vault, valued in USD. $471M APY Private Total Volume The value of all deposits, transfers and withdrawals $ 10B Curator The custodian and operator of the vault Concrete Network The blockchain which this vault operates on Ethereum Auditors Cantina Halborn Permissioned This vault requires permission in order to participate. More WLFIcx TVL TVL: Total Value Locked, the total amount held in the vault, valued in USD. $52.8M APY Private Total Volume The value of all deposits, transfers and withdrawals $ 801M Curator The custodian and operator of the vault Concrete Network The blockchain which this vault operates on Ethereum Permission required This vault requires permission in order to participate. More BTCcx TVL TVL: Total Value Locked, the total amount held in the vault, valued in USD. $102M Total Volume The value of all deposits, transfers and withdrawals $ 159M Curator The custodian and operator of the vault Concrete Network The blockchain which this vault operates on Ethereum Permission required This vault requires permission in order to participate. More Completed Campaigns Stable Total Deposited $825M Peak APY + Rewards Peak APY + Rewards is the highest APY this campaign reached, including rewards. 3.52% Total Volume The value of all deposits, transfers and withdrawals $3.96B Curator The custodian and operator of the vault Concrete Networks The blockchain which this vault operates on Stable, Ethereum Completed campaign Some Concrete vaults run as time-bounded campaigns. When such a campaign reaches its end date, the vault transitions to withdraw-only mode through a controlled wind-down process. Read more. USDai DEX & MM Total Deposited $102M Peak APY + Rewards Peak APY + Rewards is the highest APY this campaign reached, including rewar",
+      "page_text": "Earn | Concrete Earn Earn Institutional Portfolio Earn Institutional Portfolio You are accessing our products and services from a restricted jurisdiction. We do not allow access from certain jurisdictions including locations subject to sanctions restrictions and other jurisdictions where our services are ineligible for use. For more information, see our Terms of Use . If you think this is an error, try refreshing the page or contacting support . The CT Token is Here The CT Token has launched and is available to claim on concretefoundation.xyz Claim CT Stake CT Deposits $897.9M Total value of deposits for all live Concrete Vaults. Volume $26.21B The value of all deposits, transfers and withdrawals Depositors 54.01K Total depositors into Concrete vaults. Live Concrete and partner curated Web3 protocols and decentralised finance strategies. Featured USDT 9.44% APY WBTC 2.15% APY USDC 11.69% APY USD1 8% APY Stake CT TVL TVL: Total Value Locked, the total amount held in the vault. 2.67M CT Points Points are the rewards for this vault Concrete Points Vault Token The token you receive representing your deposit in the vault. sCT Vault Address The unique vault identifier on the blockchain 0x27a7...9079 Ethereum Withdrawal Token CT Wallet Setup Fordefi secures each vault with a dedicated, policy‑controlled wallet that requires approved signers and enforced transaction rules for every on‑chain action. Fordefi Curator The custodian and operator of the vault Concrete Audited For a full list of audits, see our documentation article on Audits Halborn, Cantina More Concrete DeFi USDT TVL TVL: Total Value Locked, the total amount held in the vault, valued in USD. $2.35M Live APY Live APY is a position weighted average of reported APYs. 9.44% + points Live APY 9.44% Concrete Points 7 Day Live APY 7-Day live APY is a position weighted average of reported APYs over the trailing 7 days. 8.78% Total Volume The value of all deposits, transfers and withdrawals $ 4.53B Vault Token The token you receive representing your deposit in the vault. ctDefiUSDT Vault Address The unique vault identifier on the blockchain 0x0e60...251e Ethereum Withdrawal Token USDT Wallet Setup Fordefi secures each vault with a dedicated, policy‑controlled wallet that requires approved signers and enforced transaction rules for every on‑chain action. Fordefi Curator The custodian and operator of the vault Concrete Audited For a full list of audits, see our documentation article on Audits Halborn, Cantina More WBTC Vault TVL TVL: Total Value Locked, the total amount held in the vault, valued in USD. $1.85M Live APY Live APY is a position weighted average of reported APYs. 2.15% + points Live APY 2.15% Concrete Points 7 Day Live APY 7-Day live APY is a position weighted average of reported APYs over the trailing 7 days. 2.09% Total Volume The value of all deposits, transfers and withdrawals $ 74.1M Vault Token The token you receive representing your deposit in the vault. ctWBTC Vault Address The unique vault identifier on the blockchain 0xf72b...a1c4 Ethereum Withdrawal Token WBTC Wallet Setup The vault’s privileged keys are secured through Fireblocks using MPC-CMP. Roles, approval quorums and transaction policies govern transactions using those keys. Fireblocks Curator The custodian and operator of the vault Concrete Audited For a full list of audits, see our documentation article on Audits Halborn, Code4rena, Zellic More Concrete Frontier TVL TVL: Total Value Locked, the total amount held in the vault, valued in USD. $39.5K Live APY Live APY is a position weighted average of reported APYs. 11.69% Live APY 11.69% 7 Day Live APY 7-Day live APY is a position weighted average of reported APYs over the trailing 7 days. 10.94% Total Volume The value of all deposits, transfers and withdrawals $ 8.60M Vault Token The token you receive representing your deposit in the vault. ctFrontierUSDC Vault Address The unique vault identifier on the blockchain 0xe72d...fb88 Ethereum Withdrawal Token USDC Wallet Setup The vault’s privileged keys are secured through Fireblocks using MPC-CMP. Roles, approval quorums and transaction policies govern transactions using those keys. Fireblocks Curator The custodian and operator of the vault Concrete Audited For a full list of audits, see our documentation article on Audits Halborn, Cantina More RWA USD1 TVL TVL: Total Value Locked, the total amount held in the vault, valued in USD. $25.5M Target APY Target APY is the APY this vault aims to achieve. 8% Target APY 8% Total Volume The value of all deposits, transfers and withdrawals $ 55.9M Curator The custodian and operator of the vault Concrete Network The blockchain which this vault operates on Ethereum Auditors Halborn Permissioned This vault requires permission in order to participate. More Epoch Finance TVL TVL: Total Value Locked, the total amount held in the vault, valued in USD. $43M Total Volume The value of all deposits, transfers and withdrawals $ 126M Curator The custodian and operator of the vault Concrete Network The blockchain which this vault operates on Ethereum Permissioned This vault requires permission in order to participate. More WeETH Vault TVL TVL: Total Value Locked, the total amount held in the vault, valued in USD. $433M APY Private Total Volume The value of all deposits, transfers and withdrawals $ 10B Curator The custodian and operator of the vault Concrete Network The blockchain which this vault operates on Ethereum Auditors Cantina Halborn Permissioned This vault requires permission in order to participate. More WLFIcx TVL TVL: Total Value Locked, the total amount held in the vault, valued in USD. $42.8M APY Private Total Volume The value of all deposits, transfers and withdrawals $ 801M Curator The custodian and operator of the vault Concrete Network The blockchain which this vault operates on Ethereum Permission required This vault requires permission in order to participate. More BTCcx TVL TVL: Total Value Locked, the total amount held in the vault, valued in USD. $95.1M Total Volume The value of all deposits, transfers and withdrawals $ 159M Curator The custodian and operator of the vault Concrete Network The blockchain which this vault operates on Ethereum Permission required This vault requires permission in order to participate. More Completed Campaigns Stable Total Deposited $825M Peak APY + Rewards Peak APY + Rewards is the highest APY this campaign reached, including rewards. 3.52% Total Volume The value of all deposits, transfers and withdrawals $3.96B Curator The custodian and operator of the vault Concrete Networks The blockchain which this vault operates on Stable, Ethereum Completed campaign Some Concrete vaults run as time-bounded campaigns. When such a campaign reaches its end date, the vault transitions to withdraw-only mode through a controlled wind-down process. Read more. USDai DEX & MM Total Deposited $102M Peak APY + Rewards Peak APY + Rewards is the highest APY this campaign reached, including r",
       "links": [
         {
           "text": "",
@@ -8677,17 +8677,17 @@
           "same_domain": true
         },
         {
-          "text": "USDT 8.93% APY",
+          "text": "USDT 9.44% APY",
           "url": "https://app.concrete.xyz/earn#Ethereum-Concrete-DeFi-USDT-0x0e609b710da5e0aa476224b6c0e5445ccc21251e",
           "same_domain": true
         },
         {
-          "text": "WBTC 2.23% APY",
+          "text": "WBTC 2.15% APY",
           "url": "https://app.concrete.xyz/earn#Ethereum-WBTC-Vault-0xf72bd5a56de97840f1fdd3641b556126c10aa1c4",
           "same_domain": true
         },
         {
-          "text": "USDC 11.58% APY",
+          "text": "USDC 11.69% APY",
           "url": "https://app.concrete.xyz/earn#Ethereum-Concrete-Frontier-0xe72d4cc29285e33a1bd3f2a5e433256378ebfb88",
           "same_domain": true
         },
@@ -8813,10 +8813,10 @@
   "78f84f172c47bc0a7be988e9": {
     "project_name": "Falcon Finance",
     "url": "https://app.falcon.finance",
-    "description": "DeFi protokolü. Kategori: Basis Trading. TVL: $1,487,514,368. Chain: Ethereum. DeFiLlama symbol alanı: FF.",
+    "description": "DeFi protokolü. Kategori: Basis Trading. TVL: $1,487,466,730. Chain: Ethereum. DeFiLlama symbol alanı: FF.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 1487514368,
+    "tvl_usd": 1487466730,
     "chain": "Ethereum",
     "category": "Basis Trading",
     "defillama_symbol": "FF",
@@ -8909,10 +8909,10 @@
   "fb349ca300c00f90fecbc05b": {
     "project_name": "Raydium AMM",
     "url": "https://raydium.io",
-    "description": "DeFi protokolü. Kategori: Dexs. TVL: $702,040,022. Chain: Solana. DeFiLlama symbol alanı: RAY.",
+    "description": "DeFi protokolü. Kategori: Dexs. TVL: $640,731,731. Chain: Solana. DeFiLlama symbol alanı: RAY.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 702040022,
+    "tvl_usd": 640731731,
     "chain": "Solana",
     "category": "Dexs",
     "defillama_symbol": "RAY",
@@ -8965,10 +8965,10 @@
   "c9f80a33000fbd2337433e30": {
     "project_name": "Jupiter Lend",
     "url": "https://jup.ag/?ref=f6y1ryr2snn3",
-    "description": "DeFi protokolü. Kategori: Lending. TVL: $887,136,594. Chain: Solana. DeFiLlama symbol alanı: JUP.",
+    "description": "DeFi protokolü. Kategori: Lending. TVL: $865,915,235. Chain: Solana. DeFiLlama symbol alanı: JUP.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 887136594,
+    "tvl_usd": 865915235,
     "chain": "Solana",
     "category": "Lending",
     "defillama_symbol": "JUP",
@@ -8977,7 +8977,7 @@
       "page_ok": true,
       "resolved_url": "https://jup.ag/?ref=f6y1ryr2snn3",
       "page_title": "Jupiter: The Home of Onchain Finance",
-      "page_text": "Jupiter: The Home of Onchain Finance Jupiter Search anything Search tokens Search stocks Search perps Search predictions Search lend vaults Search traders / Rewards Connect Connecting Jupiter Trade Swap Pulse Baskets New Perps Predict Gacha 1000x Bridge Beta Earn Lend New Vaults New Offerbook Beta Stake Portfolio v3 Overview Positions Transfer Watchlist More Get Help The Home of Onchain Finance Earn over 20% APY on Jupiter Vaults Earn over 20% APY on Jupiter Vaults For the next 3 months, the Re7 nOPAL looping vault will earn from $50k in extra rewards. Gacha Pack Battles are LIVE Gacha Pack Battles are LIVE Rip packs against other players. Winner takes all. Explore the new USDGO market Explore the new USDGO market Earn up to 9% APY on your USDGO, or borrow stables in size for less than 2.6% Door 2 is open 🎁 Find out what's behind it? Door 2 is open 🎁 Find out what's behind it? Close a Classic trade at 5× today for 1 entry into the $3,000 Christmas raffle. Market Limit - Take Profit DCA Ultra Ultra Ultra Sell 0.0 Buy Paste CA Connect USDC EPjF…Dt1v SOL So11…1112 Find Popular Tokens with Jupiter Spot Trade Your Opinions with Jupiter Prediction Markets Trade up to 250x Leverage with Jupiter Perps Earn Yield Simply with Jupiter Lend Vaults Maximize Your Yield with Jupiter Multiply Loops Trade Stocks Onchain with Jupiter Spot Send Crypto to Anyone as a Link with Jupiter Send Back to Swap",
+      "page_text": "Jupiter: The Home of Onchain Finance Jupiter Search anything Search tokens Search stocks Search perps Search predictions Search lend vaults Search traders / Rewards Connect Connecting Jupiter Trade Swap Pulse Baskets New Perps Predict Gacha 1000x Bridge Beta Earn Lend New Vaults New Offerbook Beta Stake Portfolio v3 Overview Positions Transfer Watchlist More Get Help The Home of Onchain Finance Gacha Pack Battles are LIVE Gacha Pack Battles are LIVE Rip packs against other players. Winner takes all. Explore the new USDGO market Explore the new USDGO market Earn up to 9% APY on your USDGO, or borrow stables in size for less than 2.6% Door 2 is open 🎁 Find out what's behind it? Door 2 is open 🎁 Find out what's behind it? Close a Classic trade at 5× today for 1 entry into the $3,000 Christmas raffle. Market Limit - Take Profit DCA Ultra Ultra Ultra Sell 0.0 Buy Paste CA Connect USDC EPjF…Dt1v SOL So11…1112 Find Popular Tokens with Jupiter Spot Trade Your Opinions with Jupiter Prediction Markets Trade up to 250x Leverage with Jupiter Perps Earn Yield Simply with Jupiter Lend Vaults Maximize Your Yield with Jupiter Multiply Loops Trade Stocks Onchain with Jupiter Spot Send Crypto to Anyone as a Link with Jupiter Send Back to Swap",
       "links": [
         {
           "text": "Jupiter",
@@ -9070,11 +9070,6 @@
           "same_domain": true
         },
         {
-          "text": "Earn over 20% APY on Jupiter Vaults",
-          "url": "https://jup.ag/earn/re7-nopal-looping-2",
-          "same_domain": true
-        },
-        {
           "text": "Gacha Pack Battles are LIVE",
           "url": "https://jup.ag/gacha/battles",
           "same_domain": true
@@ -9141,10 +9136,10 @@
   "f7c125385bf4574ab45aa9e4": {
     "project_name": "Kinetiq kHYPE",
     "url": "https://kinetiq.xyz/stake",
-    "description": "DeFi protokolü. Kategori: Liquid Staking. TVL: $570,012,650. Chain: Hyperliquid L1. DeFiLlama symbol alanı: KNTQ.",
+    "description": "DeFi protokolü. Kategori: Liquid Staking. TVL: $541,621,932. Chain: Hyperliquid L1. DeFiLlama symbol alanı: KNTQ.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 570012650,
+    "tvl_usd": 541621932,
     "chain": "Hyperliquid L1",
     "category": "Liquid Staking",
     "defillama_symbol": "KNTQ",
@@ -9412,10 +9407,10 @@
   "24db0b69c38b8e1db120dfaa": {
     "project_name": "Jito Liquid Staking",
     "url": "https://jito.network",
-    "description": "DeFi protokolü. Kategori: Liquid Staking. TVL: $629,045,464. Chain: Solana. DeFiLlama symbol alanı: JTO.",
+    "description": "DeFi protokolü. Kategori: Liquid Staking. TVL: $575,757,201. Chain: Solana. DeFiLlama symbol alanı: JTO.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 629045464,
+    "tvl_usd": 575757201,
     "chain": "Solana",
     "category": "Liquid Staking",
     "defillama_symbol": "JTO",
@@ -9628,10 +9623,10 @@
   "114ff8e1612e012ce1c5eb14": {
     "project_name": "StakeWise V3",
     "url": "https://stakewise.io/",
-    "description": "DeFi protokolü. Kategori: Liquid Staking. TVL: $573,921,032. Chain: Multi-Chain. DeFiLlama symbol alanı: SWISE.",
+    "description": "DeFi protokolü. Kategori: Liquid Staking. TVL: $517,730,885. Chain: Multi-Chain. DeFiLlama symbol alanı: SWISE.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 573921032,
+    "tvl_usd": 517730885,
     "chain": "Multi-Chain",
     "category": "Liquid Staking",
     "defillama_symbol": "SWISE",
@@ -9640,7 +9635,7 @@
       "page_ok": true,
       "resolved_url": "https://stakewise.io/",
       "page_title": "Ethereum Pool and Solo Staking | StakeWise",
-      "page_text": "Ethereum Pool and Solo Staking | StakeWise StakeWise Individual Institution Start staking Earn rewards on your ETH with StakeWise Secure the Ethereum network by staking ETH and join the biggest financial revolution of our lifetime. Start staking StakeWise is the fastest-growing staking community on Ethereum $556.96 million Total ETH locked in USD up to 7.82% Annual percentage yield 113,146 Total stakers Stake ETH to receive osETH Stay in control of your assets and earn daily rewards without lockups or limitations. Stay liquid and earn rewards Take advantage of opportunities that provide rewards on top of staking. Boost Borrow Restake DeFi StakeWise Boost Earn up to 7% APY with ETH rewards Over $200M in deposits Built using battle-tested lending markets Why us Stake with peace of mind Node validators 84 Years on mainnet 5 Total rewards paid $57.47m Decentralized protection Your stake is secured by a diverse validator network using DVT (Distributed Validator Technology) and proprietary ETH clients. Trustless by design Non-custodial services and immutable smart contracts ensure your assets remain in your control. Built by proven experts Our team has responsibly disclosed vulnerabilities in major protocols and pioneered secure staking innovations like the Vault model. $1M+ in independent audits Institutional-grade security Read the reports Discover vaults curated by our partners and powered by StakeWise Staking tailored to your needs Explore vaults Democratizing Ethereum's security layer Governance that matters. SWISE token holders shape our future through collaborative governance and earn additional rewards. Become a stakeholder Stake smarter, not harder Experience the benefits of institutional security with true decentralization. Start earning Quick links Upload in progress... Your video file is being uploaded. The currently loaded video is the source file. Upload in progress... Your video file is being uploaded. The currently loaded video is the source file.",
+      "page_text": "Ethereum Pool and Solo Staking | StakeWise StakeWise Individual Institution Start staking Earn rewards on your ETH with StakeWise Secure the Ethereum network by staking ETH and join the biggest financial revolution of our lifetime. Start staking StakeWise is the fastest-growing staking community on Ethereum $505.83 million Total ETH locked in USD up to 6.53% Annual percentage yield 113,144 Total stakers Stake ETH to receive osETH Stay in control of your assets and earn daily rewards without lockups or limitations. Stay liquid and earn rewards Take advantage of opportunities that provide rewards on top of staking. Boost Borrow Restake DeFi StakeWise Boost Earn up to 7% APY with ETH rewards Over $200M in deposits Built using battle-tested lending markets Why us Stake with peace of mind Node validators 84 Years on mainnet 5 Total rewards paid $52.29m Decentralized protection Your stake is secured by a diverse validator network using DVT (Distributed Validator Technology) and proprietary ETH clients. Trustless by design Non-custodial services and immutable smart contracts ensure your assets remain in your control. Built by proven experts Our team has responsibly disclosed vulnerabilities in major protocols and pioneered secure staking innovations like the Vault model. $1M+ in independent audits Institutional-grade security Read the reports Discover vaults curated by our partners and powered by StakeWise Staking tailored to your needs Explore vaults Democratizing Ethereum's security layer Governance that matters. SWISE token holders shape our future through collaborative governance and earn additional rewards. Become a stakeholder Stake smarter, not harder Experience the benefits of institutional security with true decentralization. Start earning Quick links Upload in progress... Your video file is being uploaded. The currently loaded video is the source file. Upload in progress... Your video file is being uploaded. The currently loaded video is the source file.",
       "links": [
         {
           "text": "StakeWise",
@@ -9975,10 +9970,10 @@
   "7387242ad7c2973d5e3f27e4": {
     "project_name": "Lista Lending",
     "url": "https://lista.org/lending",
-    "description": "DeFi protokolü. Kategori: Lending. TVL: $675,525,525. Chain: Multi-Chain. DeFiLlama symbol alanı: LISTA.",
+    "description": "DeFi protokolü. Kategori: Lending. TVL: $633,920,969. Chain: Multi-Chain. DeFiLlama symbol alanı: LISTA.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 675525525,
+    "tvl_usd": 633920969,
     "chain": "Multi-Chain",
     "category": "Lending",
     "defillama_symbol": "LISTA",
@@ -9995,10 +9990,10 @@
   "4470c8c63e04b359d8031f6d": {
     "project_name": "Liquid Collective",
     "url": "https://liquidcollective.io",
-    "description": "DeFi protokolü. Kategori: Liquid Staking. TVL: $427,064,826. Chain: Ethereum. DeFiLlama symbol alanı: -.",
+    "description": "DeFi protokolü. Kategori: Liquid Staking. TVL: $388,058,656. Chain: Ethereum. DeFiLlama symbol alanı: -.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 427064826,
+    "tvl_usd": 388058656,
     "chain": "Ethereum",
     "category": "Liquid Staking",
     "defillama_symbol": "-",
@@ -10416,10 +10411,10 @@
   "d543bb8c15614e0ff90f1dea": {
     "project_name": "Lista Liquid Staking",
     "url": "https://lista.org/",
-    "description": "DeFi protokolü. Kategori: Liquid Staking. TVL: $479,460,251. Chain: Binance. DeFiLlama symbol alanı: LISTA.",
+    "description": "DeFi protokolü. Kategori: Liquid Staking. TVL: $433,617,667. Chain: Binance. DeFiLlama symbol alanı: LISTA.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 479460251,
+    "tvl_usd": 433617667,
     "chain": "Binance",
     "category": "Liquid Staking",
     "defillama_symbol": "LISTA",
@@ -10436,10 +10431,10 @@
   "45af1d4d184e6bd29a1d3a12": {
     "project_name": "Fluid Lending",
     "url": "https://www.fluid.io/",
-    "description": "DeFi protokolü. Kategori: Lending. TVL: $605,078,889. Chain: Multi-Chain. DeFiLlama symbol alanı: FLUID.",
+    "description": "DeFi protokolü. Kategori: Lending. TVL: $539,029,324. Chain: Multi-Chain. DeFiLlama symbol alanı: FLUID.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 605078889,
+    "tvl_usd": 539029324,
     "chain": "Multi-Chain",
     "category": "Lending",
     "defillama_symbol": "FLUID",
@@ -10737,10 +10732,10 @@
   "6a7bbd95a9753099214e9415": {
     "project_name": "Lombard LBTC",
     "url": "https://www.lombard.finance/app/stake/?referrer=ssybnl",
-    "description": "DeFi protokolü. Kategori: Restaked BTC. TVL: $279,991,469. Chain: Multi-Chain. DeFiLlama symbol alanı: BARD.",
+    "description": "DeFi protokolü. Kategori: Restaked BTC. TVL: $250,953,477. Chain: Multi-Chain. DeFiLlama symbol alanı: BARD.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 279991469,
+    "tvl_usd": 250953477,
     "chain": "Multi-Chain",
     "category": "Restaked BTC",
     "defillama_symbol": "BARD",
@@ -10757,10 +10752,10 @@
   "ac2057717db16dddb72e19bb": {
     "project_name": "Obol",
     "url": "https://obol.org/",
-    "description": "DeFi protokolü. Kategori: Staking Pool. TVL: $962,847,470. Chain: Ethereum. DeFiLlama symbol alanı: OBOL.",
+    "description": "DeFi protokolü. Kategori: Staking Pool. TVL: $885,226,230. Chain: Ethereum. DeFiLlama symbol alanı: OBOL.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 962847470,
+    "tvl_usd": 885226230,
     "chain": "Ethereum",
     "category": "Staking Pool",
     "defillama_symbol": "OBOL",
@@ -11148,10 +11143,10 @@
   "ab2bfac5d792b4c203a6c492": {
     "project_name": "Optimism Bridge",
     "url": "https://app.optimism.io/bridge/deposit",
-    "description": "DeFi protokolü. Kategori: Canonical Bridge. TVL: $733,285,138. Chain: Multi-Chain. DeFiLlama symbol alanı: OP.",
+    "description": "DeFi protokolü. Kategori: Canonical Bridge. TVL: $689,835,176. Chain: Multi-Chain. DeFiLlama symbol alanı: OP.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 733285138,
+    "tvl_usd": 689835176,
     "chain": "Multi-Chain",
     "category": "Canonical Bridge",
     "defillama_symbol": "OP",
@@ -11168,10 +11163,10 @@
   "ebaf592bdc84cbf3f3c82aa2": {
     "project_name": "mETH Protocol",
     "url": "https://www.methprotocol.xyz/",
-    "description": "DeFi protokolü. Kategori: Liquid Staking. TVL: $353,587,280. Chain: Ethereum. DeFiLlama symbol alanı: COOK.",
+    "description": "DeFi protokolü. Kategori: Liquid Staking. TVL: $322,215,517. Chain: Ethereum. DeFiLlama symbol alanı: COOK.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 353587280,
+    "tvl_usd": 322215517,
     "chain": "Ethereum",
     "category": "Liquid Staking",
     "defillama_symbol": "COOK",
@@ -11635,10 +11630,10 @@
   "f7bff7336541eb7259a940ea": {
     "project_name": "Convex Finance",
     "url": "https://www.convexfinance.com/",
-    "description": "DeFi protokolü. Kategori: Yield. TVL: $349,384,014. Chain: Multi-Chain. DeFiLlama symbol alanı: CVX.",
+    "description": "DeFi protokolü. Kategori: Yield. TVL: $328,265,327. Chain: Multi-Chain. DeFiLlama symbol alanı: CVX.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 349384014,
+    "tvl_usd": 328265327,
     "chain": "Multi-Chain",
     "category": "Yield",
     "defillama_symbol": "CVX",
@@ -11952,10 +11947,10 @@
   "68faabb7ce387bdecd3858d6": {
     "project_name": "Ethena USDtb",
     "url": "https://usdtb.money",
-    "description": "DeFi protokolü. Kategori: RWA. TVL: $317,653,469. Chain: Ethereum. DeFiLlama symbol alanı: ENA.",
+    "description": "DeFi protokolü. Kategori: RWA. TVL: $317,682,008. Chain: Ethereum. DeFiLlama symbol alanı: ENA.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 317653469,
+    "tvl_usd": 317682008,
     "chain": "Ethereum",
     "category": "RWA",
     "defillama_symbol": "ENA",
@@ -12429,10 +12424,10 @@
   "c7811946a0f5abab8e3d837b": {
     "project_name": "Upshift",
     "url": "https://app.upshift.finance",
-    "description": "DeFi protokolü. Kategori: Onchain Capital Allocator. TVL: $552,648,954. Chain: Multi-Chain. DeFiLlama symbol alanı: -.",
+    "description": "DeFi protokolü. Kategori: Onchain Capital Allocator. TVL: $524,350,568. Chain: Multi-Chain. DeFiLlama symbol alanı: -.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 552648954,
+    "tvl_usd": 524350568,
     "chain": "Multi-Chain",
     "category": "Onchain Capital Allocator",
     "defillama_symbol": "-",
@@ -12441,7 +12436,7 @@
       "page_ok": true,
       "resolved_url": "https://app.upshift.finance/",
       "page_title": "Upshift • Earn",
-      "page_text": "Upshift • Earn Deposit RWA Redeem Portfolio Points Leaderboard Referrals For businesses Connect wallet Onchain yield, from 24/7 T-bills to DeFi We build custom yield products for fintechs, across DeFi and regulated strategies. Our existing vaults for stablecoins, BTC, ETH and XRP are featured below. Building a product? Add Upshift vaults to your app . ​ Total deposited Spotlight Featured vaults Docs Cookie preferences Copyright © 2026 Upshift Onchain yield, from 24/7 T-bills to DeFi We build custom yield products for fintechs, across DeFi and regulated strategies. Our existing vaults for stablecoins, BTC, ETH and XRP are featured below. Building a product? Add Upshift vaults to your app . $523,357,346 Total deposited Spotlight Featured vaults Spotlight Sentora USD + 1 Sentora USD Vault provides diversified access to USD-denominated yield strategies executed fully onchain across blue-chip DeFi protocols. View vault · Deposit now TVL $116,472,381 Total APY ( 30D ) 7.56% Share price 1.0576 Featured vaults Doma HYPE Internet Vault Core $13.12M Total deposited 1.47% Total APY (30D) Deposit tokens WHYPE Available chains HyperEVM Rewards 5× 8× Deposit NEMO ETH Prime Core $5.98M Total deposited 4.42% Total APY (30D) Deposit tokens WETH Available chains Ethereum Rewards 5× Deposit Flare XRP Yield Vault Core $23.03M Total deposited 0.99% Total APY (30D) Deposit tokens FXRP Available chains Flare Mainnet Rewards 5× Deposit Gamma Research USDC Vault Enhanced $7.60M Total deposited 8.33% Total APY (30D) Deposit tokens USDC Available chains Solana Rewards Deposit All vaults 41 All vaults 41 Cash 1 Core 32 <8% Enhanced 8 8%+ Withdraw only 2 1 2 3 4 All tokens All chains All strategists Composability Vault Deposit TVL Cap Total APY ⓘ Rewards Strategist Tokenized T-bill vault Cash Money market funds — — 3-4% Indicative — Upshift Get in touch Sentora USD Core + 1 $116,472,381 116.51M USDC — 7.56% (30D) 5× Sentora Deposit Sentora USDC Enhanced $47,787,010 47.8M USDC — 8.24% (30D) 5× Sentora Deposit Doma Sentora Frontier Vault Core $40,463,294 40.48M USDC — 7.70% (7D) 5× 8× Sentora Deposit USPC Custody Vault Core $34,627,249 34.64M USDC — 6.40% (30D) — — Deposit Gami earnUSDC Enhanced $31,746,401 31.76M USDC — 10.00% (30D) 5× Gami Labs Deposit earnAUSD Core $23,941,089 23.98M AUSD — 7.45% (30D) 5× Gamma Research Deposit Flare XRP Yield Vault Core $23,031,247 29.89M FXRP 66% 0.99% (30D) 5× Clearstar Labs Deposit Sentora PYUSD Enhanced $21,926,285 21.93M PYUSD — 8.00% Target 5× Sentora Deposit NEMO USDC Prime Enhanced $16,972,624 16.98M USDC — 9.63% (30D) 5× NEMO Deposit Doma HYPE Internet Vault Core $13,115,922 208.11K WHYPE — 1.47% (30D) 5× 8× August Deposit Tori Ecosystem Vault Core $9,342,480 9.34M trUSD — 7.59% (30D) 5× 35× RockawayX Deposit Tokenized T-bill vault Cash Money market funds Ethereum TVL — APY 3-4% Indicative Deposit USDC Strategist Upshift Cap — Rewards — Get in touch Sentora USD Core Ethereum TVL $116,472,381 116.51M USDC APY 7.56% (30D) Deposit USDC Strategist Sentora Cap — Rewards 5× Deposit Sentora USDC Enhanced Stellar TVL $47,787,010 47.8M USDC APY 8.24% (30D) Deposit USDC Strategist Sentora Cap — Rewards 5× Deposit Doma Sentora Frontier Vault Core Ethereum TVL $40,463,294 40.48M USDC APY 7.70% (7D) Deposit USDC Strategist Sentora Cap — Rewards 5× 8× Deposit USPC Custody Vault Core Ethereum TVL $34,627,249 34.64M USDC APY 6.40% (30D) Deposit USDC Strategist — Cap — Rewards — Deposit Gami earnUSDC Enhanced Stellar TVL $31,746,401 31.76M USDC APY 10.00% (30D) Deposit USDC Strategist Gami Labs Cap — Rewards 5× Deposit earnAUSD Core Monad TVL $23,941,089 23.98M AUSD APY 7.45% (30D) Deposit AUSD Strategist Gamma Research Cap — Rewards 5× Deposit Flare XRP Yield Vault Core Flare Mainnet TVL $23,031,247 29.89M FXRP APY 0.99% (30D) Deposit FXRP Strategist Clearstar Labs Cap 66% Rewards 5× Deposit Sentora PYUSD Enhanced Stellar TVL $21,926,285 21.93M PYUSD APY 8.00% Target Deposit PYUSD Strategist Sentora Cap — Rewards 5× Deposit NEMO USDC Prime Enhanced Ethereum TVL $16,972,624 16.98M USDC APY 9.63% (30D) Deposit USDC Strategist NEMO Cap — Rewards 5× Deposit Doma HYPE Internet Vault Core HyperEVM TVL $13,115,922 208.11K WHYPE APY 1.47% (30D) Deposit WHYPE Strategist August Cap — Rewards 5× 8× Deposit Tori Ecosystem Vault Core Ethereum TVL $9,342,480 9.34M trUSD APY 7.59% (30D) Deposit trUSD Strategist RockawayX Cap — Rewards 5× 35× Deposit 1 2 3 4",
+      "page_text": "Upshift • Earn Deposit RWA Redeem Portfolio Points Leaderboard Referrals For businesses Connect wallet Onchain yield, from 24/7 T-bills to DeFi We build custom yield products for fintechs, across DeFi and regulated strategies. Our existing vaults for stablecoins, BTC, ETH and XRP are featured below. Building a product? Add Upshift vaults to your app . ​ Total deposited Spotlight Featured vaults Docs Cookie preferences Copyright © 2026 Upshift Onchain yield, from 24/7 T-bills to DeFi We build custom yield products for fintechs, across DeFi and regulated strategies. Our existing vaults for stablecoins, BTC, ETH and XRP are featured below. Building a product? Add Upshift vaults to your app . $496,993,627 Total deposited Spotlight Featured vaults Spotlight Sentora USD + 1 Sentora USD Vault provides diversified access to USD-denominated yield strategies executed fully onchain across blue-chip DeFi protocols. View vault · Deposit now TVL $113,059,720 Total APY ( 30D ) 7.56% Share price 1.0576 Featured vaults Doma HYPE Internet Vault Core $12.46M Total deposited 1.47% Total APY (30D) Deposit tokens WHYPE Available chains HyperEVM Rewards 5× 8× Deposit NEMO ETH Prime Core $5.50M Total deposited 4.43% Total APY (30D) Deposit tokens WETH Available chains Ethereum Rewards 5× Deposit Flare XRP Yield Vault Core $22.26M Total deposited 0.99% Total APY (30D) Deposit tokens FXRP Available chains Flare Mainnet Rewards 5× Deposit Gamma Research USDC Vault Enhanced $7.10M Total deposited 8.33% Total APY (30D) Deposit tokens USDC Available chains Solana Rewards Deposit All vaults 41 All vaults 41 Cash 1 Core 32 <8% Enhanced 8 8%+ Withdraw only 2 1 2 3 4 All tokens All chains All strategists Composability Vault Deposit TVL Cap Total APY ⓘ Rewards Strategist Tokenized T-bill vault Cash Money market funds — — 3-4% Indicative — Upshift Get in touch Sentora USD Core + 1 $113,059,720 113.04M USDC — 7.56% (30D) 5× Sentora Deposit Sentora USDC Enhanced $47,722,750 47.71M USDC — 8.06% (30D) 5× Sentora Deposit Doma Sentora Frontier Vault Core $40,483,905 40.48M USDC — 7.70% (7D) 5× 8× Sentora Deposit USPC Custody Vault Core $34,644,887 34.64M USDC — 6.40% (30D) — — Deposit Gami earnUSDC Enhanced $31,159,611 31.15M USDC — 10.00% (30D) 5× Gami Labs Deposit earnAUSD Core $23,889,249 23.92M AUSD — 7.38% (30D) 5× Gamma Research Deposit Flare XRP Yield Vault Core $22,263,183 29.81M FXRP 66% 0.99% (30D) 5× Clearstar Labs Deposit NEMO USDC Prime Enhanced $16,659,317 16.66M USDC — 9.66% (30D) 5× NEMO Deposit Doma HYPE Internet Vault Core $12,459,942 208.11K WHYPE — 1.47% (30D) 5× 8× August Deposit Tori Ecosystem Vault Core $9,341,614 9.34M trUSD — 7.59% (30D) 5× 35× RockawayX Deposit Gamma Research USDC Vault Enhanced $7,104,966 7.1M USDC — 8.33% (30D) — Gamma Research Deposit Tokenized T-bill vault Cash Money market funds Ethereum TVL — APY 3-4% Indicative Deposit USDC Strategist Upshift Cap — Rewards — Get in touch Sentora USD Core Ethereum TVL $113,059,720 113.04M USDC APY 7.56% (30D) Deposit USDC Strategist Sentora Cap — Rewards 5× Deposit Sentora USDC Enhanced Stellar TVL $47,722,750 47.71M USDC APY 8.06% (30D) Deposit USDC Strategist Sentora Cap — Rewards 5× Deposit Doma Sentora Frontier Vault Core Ethereum TVL $40,483,905 40.48M USDC APY 7.70% (7D) Deposit USDC Strategist Sentora Cap — Rewards 5× 8× Deposit USPC Custody Vault Core Ethereum TVL $34,644,887 34.64M USDC APY 6.40% (30D) Deposit USDC Strategist — Cap — Rewards — Deposit Gami earnUSDC Enhanced Stellar TVL $31,159,611 31.15M USDC APY 10.00% (30D) Deposit USDC Strategist Gami Labs Cap — Rewards 5× Deposit earnAUSD Core Monad TVL $23,889,249 23.92M AUSD APY 7.38% (30D) Deposit AUSD Strategist Gamma Research Cap — Rewards 5× Deposit Flare XRP Yield Vault Core Flare Mainnet TVL $22,263,183 29.81M FXRP APY 0.99% (30D) Deposit FXRP Strategist Clearstar Labs Cap 66% Rewards 5× Deposit NEMO USDC Prime Enhanced Ethereum TVL $16,659,317 16.66M USDC APY 9.66% (30D) Deposit USDC Strategist NEMO Cap — Rewards 5× Deposit Doma HYPE Internet Vault Core HyperEVM TVL $12,459,942 208.11K WHYPE APY 1.47% (30D) Deposit WHYPE Strategist August Cap — Rewards 5× 8× Deposit Tori Ecosystem Vault Core Ethereum TVL $9,341,614 9.34M trUSD APY 7.59% (30D) Deposit trUSD Strategist RockawayX Cap — Rewards 5× 35× Deposit Gamma Research USDC Vault Enhanced Solana TVL $7,104,966 7.1M USDC APY 8.33% (30D) Deposit USDC Strategist Gamma Research Cap — Rewards — Deposit 1 2 3 4",
       "links": [
         {
           "text": "",
@@ -12585,11 +12580,6 @@
         },
         {
           "text": "",
-          "url": "https://app.upshift.finance/vaults/stellar/sentora-pyusd",
-          "same_domain": true
-        },
-        {
-          "text": "",
           "url": "https://app.upshift.finance/vaults/ethereum/nemo-usdc-prime",
           "same_domain": true
         },
@@ -12601,6 +12591,11 @@
         {
           "text": "",
           "url": "https://app.upshift.finance/vaults/ethereum/tori-ecosystem-vault",
+          "same_domain": true
+        },
+        {
+          "text": "",
+          "url": "https://app.upshift.finance/vaults/solana/gamma-research-usdc-vault",
           "same_domain": true
         }
       ]
@@ -12745,10 +12740,10 @@
   "4410bcb98e6e76f2137e9e74": {
     "project_name": "Polymarket International",
     "url": "https://polymarket.com",
-    "description": "DeFi protokolü. Kategori: Prediction Market. TVL: $303,227,392. Chain: Polygon. DeFiLlama symbol alanı: -.",
+    "description": "DeFi protokolü. Kategori: Prediction Market. TVL: $295,430,031. Chain: Polygon. DeFiLlama symbol alanı: -.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 303227392,
+    "tvl_usd": 295430031,
     "chain": "Polygon",
     "category": "Prediction Market",
     "defillama_symbol": "-",
@@ -12757,7 +12752,7 @@
       "page_ok": true,
       "resolved_url": "https://polymarket.com/",
       "page_title": "Polymarket | The World’s Largest Prediction Market™",
-      "page_text": "Polymarket | The World’s Largest Prediction Market™ Skip to main content To trade in the US, go to polymarket.us Predict Perps Sections Predict Perps Trending Combos Perps Breaking New Live Politics Sports Crypto Compute New Esports Iran Finance Geopolitics Tech Elections Culture Economy Weather More More To trade in the US, go to polymarket.us Polymarket | The World’s Largest Prediction Market™ Featured markets Jensen Huang out as NVIDIA CEO again by...? Jan 1, 2028 December 31, 2027 40% June 30, 2027 35% $3M Vol · 2 more Dota 2: Team Tidebound vs Froglings (BO3) - DreamLeague Group Stage Live Game 3 • Best of 3 Team 71% Froglings 30% $1M Vol NVDA Perp 10x Nvidia $138.48 -7.93% Long Short $4.74M Vol Will the RSA-2048 challenge number be factored by...? Jan 1, 2029 December 31, 2028 26% December 31, 2027 17% $1M Vol · 2 more Will Satoshi move any Bitcoin by...? Jan 1, 2028 December 31, 2027 22% June 30, 2027 17% $8M Vol · 1 more What price will Bitcoin hit in 2026? Jan 1, 2027 ↓ 45,000 66% ↓ 40,000 38% $109M Vol · 2 more Fed Decision in December? Dec 10, 2026 25 bps increase 96% 50+ bps increase 2% $102M Vol · 2 more TIME Person of the Year 2026 Jul 1, 2027 James Talarico 25% Abdul El-Sayed 19% $4M Vol · 2 more Prime Minister of Israel after the next election? Oct 28, 2026 Gadi Eizenkot 90% Benjamin Netanyahu 10% $102M Vol · 2 more Bitcoin Up or Down - December 4, 3:50PM-3:55PM ET Up Down $13M Vol Next French Presidential Election Apr 19, 2027 Marine Le Pen 48% David Lisnard 26% $194M Vol · 2 more Featured markets Jensen Huang out as NVIDIA CEO again by...? December 31, 2027 40% June 30, 2027 35% March 31, 2027 28% December 31, 2026 12% AP News ・ Jensen Huang to testify publicly as Nvidia scrutiny deepens on Capitol Hill | AP News NPR ・ Nvidia CEO Jensen Huang testifies to Senate committee : NPR TechCrunch ・ 'The board did not ask me to leave,’ Jensen Huang says | TechCrunch CBS News ・ 5 key takeaways from Nvidia CEO Jensen Huang's Senate testimony today ABC News ・ Jensen Huang testimony live updates: Huang grilled about relationships, chip smuggling AP News ・ Jensen Huang to testify publicly as Nvidia scrutiny deepens on Capitol Hill | AP News NPR ・ Nvidia CEO Jensen Huang testifies to Senate committee : NPR TechCrunch ・ 'The board did not ask me to leave,’ Jensen Huang says | TechCrunch CBS News ・ 5 key takeaways from Nvidia CEO Jensen Huang's Senate testimony today ABC News ・ Jensen Huang testimony live updates: Huang grilled about relationships, chip smuggling AP News ・ Jensen Huang to testify publicly as Nvidia scrutiny deepens on Capitol Hill | AP News NPR ・ Nvidia CEO Jensen Huang testifies to Senate committee : NPR TechCrunch ・ 'The board did not ask me to leave,’ Jensen Huang says | TechCrunch CBS News ・ 5 key takeaways from Nvidia CEO Jensen Huang's Senate testimony today ABC News ・ Jensen Huang testimony live updates: Huang grilled about relationships, chip smuggling December 31, 2027 40% June 30, 2027 35% March 31, 2027 28% December 31, 2026 12% $3M Vol Ends Jan 1, 2028 · French Election Sports All markets All Time POTY Claude Opus EPL Cryptography AI Math Fed Israel G20 Summit Iran Jensen Huang Pete Hegseth AI GTA Anthropic IPO World Chess Championship GPU Prices Trump 2028 Election Tweet Markets Derivatives French Election 24hr Volume All Active Hide sports Hide crypto Hide earnings All markets All Time POTY Claude Opus EPL Cryptography AI Math Fed Israel G20 Summit Iran Jensen Huang Pete Hegseth AI GTA Anthropic IPO World Chess Championship GPU Prices Trump 2028 Election Tweet Markets Derivatives French Election 24hr Volume All Active Hide sports Hide crypto Hide earnings Jensen Huang out as NVIDIA CEO again by...? December 31, 2027 40% Yes 40% No 60% June 30, 2027 35% Yes 35% No 66% December 31, 2027 40% Yes 40% No 60% June 30, 2027 35% Yes 35% No 66% $3M Vol. Bitcoin Up or Down - December 4, 3:50PM-3:55PM ET 56% Up Up Down Live Cloudflare CEO's encryption warning: what was found? Elliptic-curve weakness 41% Yes 41% No 60% RSA weakness 34% Yes 34% No 66% Elliptic-curve weakness 41% Yes 41% No 60% RSA weakness 34% Yes 34% No 66% NEW · $122K Vol. Team Tidebound 75% Froglings 26% Team Froglings $1M Vol. · Dota 2 Toulouse 0% PSG 98% Toulouse DRAW PSG $1M Vol. · Ligue 1 Yellow Submarine 16% LGD Gaming 84% Yellow LGD Gaming $969K Vol. · Dota 2 Bologna 46% Roma 23% Bologna DRAW Roma $875K Vol. · Serie A ANT Anthropic 10 x Perps $122.14 +0.23% $8.04M vol Bayern 89% SC Paderborn 07 2% Bayern DRAW SC Pade. $692K Vol. · Bundesliga 76ers 52% Hawks 49% 76ers Hawks $602K Vol. · NBA Will the RSA-2048 challenge number be factored by...? December 31, 2028 26% Yes 26% No 75% December 31, 2027 17% Yes 17% No 84% December 31, 2028 26% Yes 26% No 75% December 31, 2027 17% Yes 17% No 84% $1M Vol. Will Satoshi move any Bitcoin by...? December 31, 2027 22% Yes 22% No 79% June 30, 2027 17% Yes 17% No 84% December 31, 2027 22% Yes 22% No 79% June 30, 2027 17% Yes 17% No 84% $8M Vol. What price will Bitcoin hit in 2026? ↓ 45,000 66% Yes 66% No 34% ↓ 40,000 38% Yes 38% No 62% ↓ 45,000 66% Yes 66% No 34% ↓ 40,000 38% Yes 38% No 62% $109M Vol. · Bitcoin Monthly Fed Decision in December? 25 bps increase 96% Yes 96% No 4% 50+ bps increase 2% Yes 2% No 98% 25 bps increase 96% Yes 96% No 4% 50+ bps increase 2% Yes 2% No 98% $102M Vol. Monthly TIME Person of the Year 2026 James Talarico 25% Yes 25% No 75% Abdul El-Sayed 19% Yes 19% No 82% James Talarico 25% Yes 25% No 75% Abdul El-Sayed 19% Yes 19% No 82% $4M Vol. TIME Person of the Year 2026: Which theme? Democrats / Midterms 35% Yes 35% No 66% Iran / Middle East 14% Yes 14% No 86% Democrats / Midterms 35% Yes 35% No 66% Iran / Middle East 14% Yes 14% No 86% $1M Vol. Quantum breaks Bitcoin by ___? December 31, 2027 14% Yes 14% No 87% March 31, 2027 4% Yes 4% No 96% December 31, 2027 14% Yes 14% No 87% March 31, 2027 4% Yes 4% No 96% $85K Vol. Next Claude Opus (5.6+) released by...? January 31 92% Yes 92% No 9% January 8 79% Yes 79% No 22% January 31 92% Yes 92% No 9% January 8 79% Yes 79% No 22% $234K Vol. Highest grossing movie in 2026? Spider-Man: Brand New Day 74% Yes 74% No 27% Avengers: Doomsday 27% Yes 27% No 73% Spider-Man: Brand New Day 74% Yes 74% No 27% Avengers: Doomsday 27% Yes 27% No 73% $20M Vol. Government shutdown by...? December 31, 2027 66% Yes 66% No 34% December 31 24% Yes 24% No 77% December 31, 2027 66% Yes 66% No 34% December 31 24% Yes 24% No 77% $368K Vol. Pete Hegseth out as Secretary of Defense by... June 30, 2027 52% Yes 52% No 48% December 31 13% Yes 13% No 88% June 30, 2027 52% Yes 52% No 48% December 31 13% Yes 13% No 88% $4M Vol. Prime Minister of Israel after the next election? Gadi Eizenkot 90% Yes 90% No 10% Benjamin Netanyahu 10% Yes 10% No 90% Gadi Eizenkot 90% Yes 90% No 10% Benjamin Netanyahu 10% Yes 10% No 90% $102M Vol. Next Israeli government formed by...? June 30, 2027 95% Yes 95% No 5% February 28, 2027 92% Yes 92% No 9% June 30, 2027 95% Yes 95% No 5% February 28, 2027 92% Yes 92% No 9% $1M ",
+      "page_text": "Polymarket | The World’s Largest Prediction Market™ Skip to main content To trade in the US, go to polymarket.us Predict Perps Sections Predict Perps Trending Combos Perps Breaking New Live Politics Sports Crypto Compute New Esports Iran Finance Geopolitics Tech Elections Culture Economy Weather More More To trade in the US, go to polymarket.us Polymarket | The World’s Largest Prediction Market™ Featured markets Jensen Huang out as NVIDIA CEO again by...? Jan 1, 2028 December 31, 2027 53% June 30, 2027 45% $4M Vol · 2 more Will P vs BQP be solved by...? Jan 1, 2028 December 31, 2027 36% March 31, 2027 14% $53.3K Vol · 1 more NVDA Perp 10x Nvidia $134.68 -5.94% Long Short $7.30M Vol Counter-Strike: Nemiga vs Legacy (BO3) - PGL Major Singapore Stage 3 Live 2/3 Nemiga 35% Legacy 66% $3M Vol · 2 more Will the RSA-2048 challenge number be factored by...? Jan 1, 2029 December 31, 2028 27% December 31, 2027 16% $1M Vol · 2 more Will Satoshi move any Bitcoin by...? Jan 1, 2028 December 31, 2027 21% June 30, 2027 17% $8M Vol · 1 more What price will Bitcoin hit in 2026? Jan 1, 2027 ↓ 40,000 56% ↓ 35,000 28% $111M Vol · 2 more Fed Decision in December? Dec 10, 2026 25 bps increase 97% No change 2% $106M Vol · 2 more TIME Person of the Year 2026 Jul 1, 2027 James Talarico 23% Abdul El-Sayed 19% $4M Vol · 2 more Prime Minister of Israel after the next election? Oct 28, 2026 Gadi Eizenkot 89% Benjamin Netanyahu 10% $102M Vol · 2 more Bitcoin Up or Down - December 5, 2:45AM-2:50AM ET Up Down $15M Vol Next French Presidential Election Apr 19, 2027 Marine Le Pen 46% David Lisnard 31% $194M Vol · 2 more Featured markets Jensen Huang out as NVIDIA CEO again by...? December 31, 2027 53% June 30, 2027 45% March 31, 2027 38% December 31, 2026 18% AP News ・ Nvidia faces challenges after Huang's return as CEO | AP News CBS News ・ Nvidia faces even more heat after Jensen Huang's rocky Senate hearing, experts say NPR ・ Nvidia CEO Jensen Huang testifies to Senate committee : NPR Axios ・ Jensen Huang scrutiny lingers as Nvidia stock plunges Bloomberg ・ Nvidia CEO Jensen Huang Held Security Clearance Until November, Lawmaker Says AP News ・ Nvidia faces challenges after Huang's return as CEO | AP News CBS News ・ Nvidia faces even more heat after Jensen Huang's rocky Senate hearing, experts say NPR ・ Nvidia CEO Jensen Huang testifies to Senate committee : NPR Axios ・ Jensen Huang scrutiny lingers as Nvidia stock plunges Bloomberg ・ Nvidia CEO Jensen Huang Held Security Clearance Until November, Lawmaker Says AP News ・ Nvidia faces challenges after Huang's return as CEO | AP News CBS News ・ Nvidia faces even more heat after Jensen Huang's rocky Senate hearing, experts say NPR ・ Nvidia CEO Jensen Huang testifies to Senate committee : NPR Axios ・ Jensen Huang scrutiny lingers as Nvidia stock plunges Bloomberg ・ Nvidia CEO Jensen Huang Held Security Clearance Until November, Lawmaker Says December 31, 2027 53% June 30, 2027 45% March 31, 2027 38% December 31, 2026 18% $4M Vol Ends Jan 1, 2028 · French Election P vs BQP All markets All Time POTY Claude Opus Cryptography AI Math Fed Israel G20 Summit Iran Lebanon Jensen Huang Pete Hegseth AI GTA Anthropic IPO World Chess Championship GPU Prices Trump 2028 Election Tweet Markets Derivatives French Election 24hr Volume All Active Hide sports Hide crypto Hide earnings All markets All Time POTY Claude Opus Cryptography AI Math Fed Israel G20 Summit Iran Lebanon Jensen Huang Pete Hegseth AI GTA Anthropic IPO World Chess Championship GPU Prices Trump 2028 Election Tweet Markets Derivatives French Election 24hr Volume All Active Hide sports Hide crypto Hide earnings Jensen Huang out as NVIDIA CEO again by...? December 31, 2027 53% Yes 53% No 47% June 30, 2027 45% Yes 45% No 56% December 31, 2027 53% Yes 53% No 47% June 30, 2027 45% Yes 45% No 56% $4M Vol. Bitcoin Up or Down - December 5, 2:45AM-2:50AM ET 51% Up Up Down Live Will P vs BQP be solved by...? December 31, 2027 36% Yes 36% No 65% March 31, 2027 9% Yes 9% No 91% December 31, 2027 36% Yes 36% No 65% March 31, 2027 9% Yes 9% No 91% NEW · $53K Vol. Nemiga 35% Legacy 66% Nemiga Legacy $3M Vol. · CS2 THE ONE 17% MOUZ 84% THE ONE MOUZ $541K Vol. · CS2 Yaroslav Amosov 43% Ian Machado Garry 57% Yaroslav Ian Machado $651K Vol. · UFC P vs BQP proven equal or unequal by end of 2027? Not solved by Dec 31, 2027 65% Yes 65% No 36% P = BQP 26% Yes 26% No 75% Not solved by Dec 31, 2027 65% Yes 65% No 36% P = BQP 26% Yes 26% No 75% NEW · $22K Vol. ANT Anthropic 10 x Perps $126.84 +9.31% $7.81M vol Cloudflare CEO's encryption warning: what was found? Elliptic-curve weakness 51% Yes 51% No 49% RSA weakness 16% Yes 16% No 85% Elliptic-curve weakness 51% Yes 51% No 49% RSA weakness 16% Yes 16% No 85% NEW · $150K Vol. Will the RSA-2048 challenge number be factored by...? December 31, 2028 27% Yes 27% No 74% December 31, 2027 16% Yes 16% No 85% December 31, 2028 27% Yes 27% No 74% December 31, 2027 16% Yes 16% No 85% $1M Vol. Will Satoshi move any Bitcoin by...? December 31, 2027 21% Yes 21% No 80% June 30, 2027 17% Yes 17% No 84% December 31, 2027 21% Yes 21% No 80% June 30, 2027 17% Yes 17% No 84% $8M Vol. What price will Bitcoin hit in 2026? ↓ 40,000 56% Yes 56% No 44% ↓ 35,000 28% Yes 28% No 72% ↓ 40,000 56% Yes 56% No 44% ↓ 35,000 28% Yes 28% No 72% $111M Vol. · Bitcoin Monthly Fed Decision in December? 25 bps increase 97% Yes 97% No 3% No change 2% Yes 2% No 98% 25 bps increase 97% Yes 97% No 3% No change 2% Yes 2% No 98% $106M Vol. Monthly Howard Lutnick out as Secretary of Commerce by...? March 31, 2027 44% Yes 44% No 57% December 31 17% Yes 17% No 84% March 31, 2027 44% Yes 44% No 57% December 31 17% Yes 17% No 84% $1M Vol. TIME Person of the Year 2026 James Talarico 23% Yes 23% No 77% Abdul El-Sayed 19% Yes 19% No 82% James Talarico 23% Yes 23% No 77% Abdul El-Sayed 19% Yes 19% No 82% $4M Vol. TIME Person of the Year 2026: Which theme? Democrats / Midterms 35% Yes 35% No 66% Tech / AI / Space 15% Yes 15% No 86% Democrats / Midterms 35% Yes 35% No 66% Tech / AI / Space 15% Yes 15% No 86% $1M Vol. Quantum breaks Bitcoin by ___? December 31, 2027 11% Yes 11% No 90% March 31, 2027 4% Yes 4% No 96% December 31, 2027 11% Yes 11% No 90% March 31, 2027 4% Yes 4% No 96% $91K Vol. Next Claude Opus (5.6+) released by...? January 31 92% Yes 92% No 9% January 8 79% Yes 79% No 21% January 31 92% Yes 92% No 9% January 8 79% Yes 79% No 21% $238K Vol. Highest grossing movie in 2026? Spider-Man: Brand New Day 77% Yes 77% No 24% Avengers: Doomsday 22% Yes 22% No 78% Spider-Man: Brand New Day 77% Yes 77% No 24% Avengers: Doomsday 22% Yes 22% No 78% $20M Vol. Government shutdown by...? December 31, 2027 66% Yes 66% No 34% December 31 26% Yes 26% No 75% December 31, 2027 66% Yes 66% No 34% December 31 26% Yes 26% No 75% $376K Vol. Pete Hegseth out as Secretary of Defense by... June 30, 2027 53% Yes 53% No 48% December 31 13% Yes 13% No 88% June 30, 2027 53% Yes 53% No 48% December 31 13% Yes 13% No 88% $4M Vol. Prime Minister of Israe",
       "links": [
         {
           "text": "Skip to main content",
@@ -12890,28 +12885,28 @@
           "same_domain": true
         },
         {
-          "text": "December 31, 2027 40%",
+          "text": "December 31, 2027 53%",
           "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt/jensen-huang-announced-resignation-or-removal-again-by-december-31-2027",
           "same_domain": true
         },
         {
-          "text": "June 30, 2027 35%",
+          "text": "June 30, 2027 45%",
           "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt/jensen-huang-announced-resignation-or-removal-again-by-june-30-2027",
           "same_domain": true
         },
         {
           "text": "",
-          "url": "https://polymarket.com/esports/dota-2/general/dota2-tt2-frogli-2026-12-04",
+          "url": "https://polymarket.com/event/will-p-vs-bqp-be-solved-by",
           "same_domain": true
         },
         {
-          "text": "Team 71%",
-          "url": "https://polymarket.com/esports/dota-2/general/dota2-tt2-frogli-2026-12-04?outcomeIndex=0",
+          "text": "December 31, 2027 36%",
+          "url": "https://polymarket.com/event/will-p-vs-bqp-be-solved-by/will-p-vs-bqp-be-solved-by-december-31-2027",
           "same_domain": true
         },
         {
-          "text": "Froglings 30%",
-          "url": "https://polymarket.com/esports/dota-2/general/dota2-tt2-frogli-2026-12-04?outcomeIndex=1",
+          "text": "March 31, 2027 14%",
+          "url": "https://polymarket.com/event/will-p-vs-bqp-be-solved-by/will-p-vs-bqp-be-solved-by-march-31-2027",
           "same_domain": true
         },
         {
@@ -12936,16 +12931,31 @@
         },
         {
           "text": "",
+          "url": "https://polymarket.com/esports/cs2/general/cs2-nemi1-lgc-2026-12-05",
+          "same_domain": true
+        },
+        {
+          "text": "Nemiga 35%",
+          "url": "https://polymarket.com/esports/cs2/general/cs2-nemi1-lgc-2026-12-05?outcomeIndex=0",
+          "same_domain": true
+        },
+        {
+          "text": "Legacy 66%",
+          "url": "https://polymarket.com/esports/cs2/general/cs2-nemi1-lgc-2026-12-05?outcomeIndex=1",
+          "same_domain": true
+        },
+        {
+          "text": "",
           "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
           "same_domain": true
         },
         {
-          "text": "December 31, 2028 26%",
+          "text": "December 31, 2028 27%",
           "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by/will-rsa-2048-be-factored-by-december-31-2028",
           "same_domain": true
         },
         {
-          "text": "December 31, 2027 17%",
+          "text": "December 31, 2027 16%",
           "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by/will-rsa-2048-be-factored-by-december-31-2027",
           "same_domain": true
         },
@@ -12955,7 +12965,7 @@
           "same_domain": true
         },
         {
-          "text": "December 31, 2027 22%",
+          "text": "December 31, 2027 21%",
           "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026/will-satoshi-move-any-bitcoin-by-december-31-2027",
           "same_domain": true
         },
@@ -12970,13 +12980,13 @@
           "same_domain": true
         },
         {
-          "text": "↓ 45,000 66%",
-          "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027/will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573",
+          "text": "↓ 40,000 56%",
+          "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
           "same_domain": true
         },
         {
-          "text": "↓ 40,000 38%",
-          "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
+          "text": "↓ 35,000 28%",
+          "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027/will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
           "same_domain": true
         },
         {
@@ -12985,13 +12995,13 @@
           "same_domain": true
         },
         {
-          "text": "25 bps increase 96%",
+          "text": "25 bps increase 97%",
           "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632/will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
           "same_domain": true
         },
         {
-          "text": "50+ bps increase 2%",
-          "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632/will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637",
+          "text": "No change 2%",
+          "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632/will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
           "same_domain": true
         },
         {
@@ -13000,7 +13010,7 @@
           "same_domain": true
         },
         {
-          "text": "James Talarico 25%",
+          "text": "James Talarico 23%",
           "url": "https://polymarket.com/event/time-person-of-the-year-2026/will-james-talarico-be-time-person-of-the-year-2026",
           "same_domain": true
         },
@@ -13015,7 +13025,7 @@
           "same_domain": true
         },
         {
-          "text": "Gadi Eizenkot 90%",
+          "text": "Gadi Eizenkot 89%",
           "url": "https://polymarket.com/event/who-will-be-the-next-prime-minister-of-israel-after-the-next-election/will-gadi-eizenkot-be-the-next-prime-minister-of-israel",
           "same_domain": true
         },
@@ -13026,17 +13036,17 @@
         },
         {
           "text": "",
-          "url": "https://polymarket.com/event/btc-updown-5m-1796417400",
+          "url": "https://polymarket.com/event/btc-updown-5m-1796456700",
           "same_domain": true
         },
         {
           "text": "Up",
-          "url": "https://polymarket.com/event/btc-updown-5m-1796417400?outcomeIndex=0",
+          "url": "https://polymarket.com/event/btc-updown-5m-1796456700?outcomeIndex=0",
           "same_domain": true
         },
         {
           "text": "Down",
-          "url": "https://polymarket.com/event/btc-updown-5m-1796417400?outcomeIndex=1",
+          "url": "https://polymarket.com/event/btc-updown-5m-1796456700?outcomeIndex=1",
           "same_domain": true
         },
         {
@@ -13045,12 +13055,12 @@
           "same_domain": true
         },
         {
-          "text": "Marine Le Pen 48%",
+          "text": "Marine Le Pen 46%",
           "url": "https://polymarket.com/event/next-french-presidential-election/will-marine-le-pen-win-the-2027-french-presidential-election",
           "same_domain": true
         },
         {
-          "text": "David Lisnard 26%",
+          "text": "David Lisnard 31%",
           "url": "https://polymarket.com/event/next-french-presidential-election/will-david-lisnard-win-the-2027-french-presidential-election",
           "same_domain": true
         },
@@ -13065,27 +13075,32 @@
           "same_domain": true
         },
         {
-          "text": "December 31, 2027 40%",
+          "text": "December 31, 2027 53%",
           "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt/jensen-huang-announced-resignation-or-removal-again-by-december-31-2027",
           "same_domain": true
         },
         {
-          "text": "June 30, 2027 35%",
+          "text": "June 30, 2027 45%",
           "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt/jensen-huang-announced-resignation-or-removal-again-by-june-30-2027",
           "same_domain": true
         },
         {
-          "text": "March 31, 2027 28%",
+          "text": "March 31, 2027 38%",
           "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt/jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
           "same_domain": true
         },
         {
-          "text": "December 31, 2026 12%",
+          "text": "December 31, 2026 18%",
           "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt/jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
           "same_domain": true
         },
         {
-          "text": "AP News ・ Jensen Huang to testify publicly as Nvidia scrutiny deepens on Capitol Hill | AP News",
+          "text": "AP News ・ Nvidia faces challenges after Huang's return as CEO | AP News",
+          "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+          "same_domain": true
+        },
+        {
+          "text": "CBS News ・ Nvidia faces even more heat after Jensen Huang's rocky Senate hearing, experts say",
           "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt",
           "same_domain": true
         },
@@ -13095,47 +13110,22 @@
           "same_domain": true
         },
         {
-          "text": "TechCrunch ・ 'The board did not ask me to leave,’ Jensen Huang says | TechCrunch",
+          "text": "Axios ・ Jensen Huang scrutiny lingers as Nvidia stock plunges",
           "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt",
           "same_domain": true
         },
         {
-          "text": "CBS News ・ 5 key takeaways from Nvidia CEO Jensen Huang's Senate testimony today",
+          "text": "Bloomberg ・ Nvidia CEO Jensen Huang Held Security Clearance Until November, Lawmaker Says",
           "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt",
           "same_domain": true
         },
         {
-          "text": "ABC News ・ Jensen Huang testimony live updates: Huang grilled about relationships, chip smuggling",
+          "text": "AP News ・ Nvidia faces challenges after Huang's return as CEO | AP News",
           "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt",
           "same_domain": true
         },
         {
-          "text": "AP News ・ Jensen Huang to testify publicly as Nvidia scrutiny deepens on Capitol Hill | AP News",
-          "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt",
-          "same_domain": true
-        },
-        {
-          "text": "NPR ・ Nvidia CEO Jensen Huang testifies to Senate committee : NPR",
-          "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt",
-          "same_domain": true
-        },
-        {
-          "text": "TechCrunch ・ 'The board did not ask me to leave,’ Jensen Huang says | TechCrunch",
-          "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt",
-          "same_domain": true
-        },
-        {
-          "text": "CBS News ・ 5 key takeaways from Nvidia CEO Jensen Huang's Senate testimony today",
-          "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt",
-          "same_domain": true
-        },
-        {
-          "text": "ABC News ・ Jensen Huang testimony live updates: Huang grilled about relationships, chip smuggling",
-          "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt",
-          "same_domain": true
-        },
-        {
-          "text": "AP News ・ Jensen Huang to testify publicly as Nvidia scrutiny deepens on Capitol Hill | AP News",
+          "text": "CBS News ・ Nvidia faces even more heat after Jensen Huang's rocky Senate hearing, experts say",
           "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt",
           "same_domain": true
         },
@@ -13145,17 +13135,22 @@
           "same_domain": true
         },
         {
-          "text": "TechCrunch ・ 'The board did not ask me to leave,’ Jensen Huang says | TechCrunch",
+          "text": "Axios ・ Jensen Huang scrutiny lingers as Nvidia stock plunges",
           "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt",
           "same_domain": true
         },
         {
-          "text": "CBS News ・ 5 key takeaways from Nvidia CEO Jensen Huang's Senate testimony today",
+          "text": "Bloomberg ・ Nvidia CEO Jensen Huang Held Security Clearance Until November, Lawmaker Says",
           "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt",
           "same_domain": true
         },
         {
-          "text": "ABC News ・ Jensen Huang testimony live updates: Huang grilled about relationships, chip smuggling",
+          "text": "AP News ・ Nvidia faces challenges after Huang's return as CEO | AP News",
+          "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+          "same_domain": true
+        },
+        {
+          "text": "CBS News ・ Nvidia faces even more heat after Jensen Huang's rocky Senate hearing, experts say",
           "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt",
           "same_domain": true
         }
@@ -13166,10 +13161,10 @@
   "9e88c649d1becaa4a49c2fab": {
     "project_name": "Re",
     "url": "https://app.re.xyz",
-    "description": "DeFi protokolü. Kategori: RWA. TVL: $434,002,150. Chain: Multi-Chain. DeFiLlama symbol alanı: RE.",
+    "description": "DeFi protokolü. Kategori: RWA. TVL: $426,878,305. Chain: Multi-Chain. DeFiLlama symbol alanı: RE.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 434002150,
+    "tvl_usd": 426878305,
     "chain": "Multi-Chain",
     "category": "RWA",
     "defillama_symbol": "RE",
@@ -14120,10 +14115,10 @@
   "3c7ddcf1b4c4e9580627af22": {
     "project_name": "JustLend sTRX",
     "url": "https://app.justlend.org/strx?lang=en-US",
-    "description": "DeFi protokolü. Kategori: Liquid Staking. TVL: $2,699,613,683. Chain: Tron. DeFiLlama symbol alanı: JST.",
+    "description": "DeFi protokolü. Kategori: Liquid Staking. TVL: $2,574,886,091. Chain: Tron. DeFiLlama symbol alanı: JST.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 2699613683,
+    "tvl_usd": 2574886091,
     "chain": "Tron",
     "category": "Liquid Staking",
     "defillama_symbol": "JST",
@@ -14140,10 +14135,10 @@
   "60faf6d375c220190f927ccc": {
     "project_name": "Huma",
     "url": "https://app.huma.finance",
-    "description": "DeFi protokolü. Kategori: RWA. TVL: $363,117,796. Chain: Multi-Chain. DeFiLlama symbol alanı: HUMA.",
+    "description": "DeFi protokolü. Kategori: RWA. TVL: $362,987,802. Chain: Multi-Chain. DeFiLlama symbol alanı: HUMA.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 363117796,
+    "tvl_usd": 362987802,
     "chain": "Multi-Chain",
     "category": "RWA",
     "defillama_symbol": "HUMA",
@@ -14186,10 +14181,10 @@
   "00b1bccd59339d3e72180fd1": {
     "project_name": "Nonce Capital",
     "url": "https://nonce-capital.xyz/",
-    "description": "DeFi protokolü. Kategori: Risk Curators. TVL: $448,476,097. Chain: Multi-Chain. DeFiLlama symbol alanı: -.",
+    "description": "DeFi protokolü. Kategori: Risk Curators. TVL: $420,217,904. Chain: Multi-Chain. DeFiLlama symbol alanı: -.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 448476097,
+    "tvl_usd": 420217904,
     "chain": "Multi-Chain",
     "category": "Risk Curators",
     "defillama_symbol": "-",
@@ -14198,7 +14193,7 @@
       "page_ok": true,
       "resolved_url": "https://nonce-capital.xyz/",
       "page_title": "Nonce Capital",
-      "page_text": "Nonce Capital Nonce Blog Deposit Deposit EtherFi Earn Sign In Dashboard INSTITUTIONAL DEFI YIELD Institutional-grade DeFi yield. Transparent vaults, systematic execution, disciplined risk. WHY INSTITUTIONS HESITATE ON DEFI Fragmented tooling, opaque execution, unaccountable pipelines. We built a curator practice that fixes that. $413.2M TOTAL VALUE LOCKED Liquid ETH $290.8M TVL Liquid USD $105.5M TVL Liquid BTC $16.9M TVL TVL is point-in-time at last deploy. Sources available on request. HOW CAPITAL FLOWS From deposit to yield output, every step runs through a single, transparent pipeline. DEPOSIT Stablecoins, ETH, BTC LIQUID ETH LIQUID USD LIQUID BTC STRATEGY ROUTER Automated allocation and rebalancing RISK ENGINE Severity-scored position monitoring YIELD OUTPUT Compounding returns OUR SECURITY PARTNERS 01 Disciplined Execution Routing, rebalancing, and risk tooling run through an integrated stack we maintain end to end. Investment decisions are not gated by black-box dependencies. 02 Automated Execution, Not Manual Trades Severity-scored risk parameters trigger automated responses, from alerts to capital redeployment. Every strategy runs through staging-validated automation, not spreadsheets and Telegram groups. 03 Risk Data Is a First-Class System Fault-level and position-level risk schemas, severity-based escalation, automated actions from monitoring to capital deployment. Risk isn't a checkbox. It's the architecture. NONCE CAPITAL This website is for informational purposes only and does not constitute an offer to sell or solicitation to buy any securities or investment products. Past performance is not indicative of future results. Â© 2026 NONCE CAPITAL LLC",
+      "page_text": "Nonce Capital Nonce Blog Deposit Deposit EtherFi Earn Sign In Dashboard INSTITUTIONAL DEFI YIELD Institutional-grade DeFi yield. Transparent vaults, systematic execution, disciplined risk. WHY INSTITUTIONS HESITATE ON DEFI Fragmented tooling, opaque execution, unaccountable pipelines. We built a curator practice that fixes that. $388.5M TOTAL VALUE LOCKED Liquid ETH $267.3M TVL Liquid USD $105.3M TVL Liquid BTC $15.9M TVL TVL is point-in-time at last deploy. Sources available on request. HOW CAPITAL FLOWS From deposit to yield output, every step runs through a single, transparent pipeline. DEPOSIT Stablecoins, ETH, BTC LIQUID ETH LIQUID USD LIQUID BTC STRATEGY ROUTER Automated allocation and rebalancing RISK ENGINE Severity-scored position monitoring YIELD OUTPUT Compounding returns OUR SECURITY PARTNERS 01 Disciplined Execution Routing, rebalancing, and risk tooling run through an integrated stack we maintain end to end. Investment decisions are not gated by black-box dependencies. 02 Automated Execution, Not Manual Trades Severity-scored risk parameters trigger automated responses, from alerts to capital redeployment. Every strategy runs through staging-validated automation, not spreadsheets and Telegram groups. 03 Risk Data Is a First-Class System Fault-level and position-level risk schemas, severity-based escalation, automated actions from monitoring to capital deployment. Risk isn't a checkbox. It's the architecture. NONCE CAPITAL This website is for informational purposes only and does not constitute an offer to sell or solicitation to buy any securities or investment products. Past performance is not indicative of future results. Â© 2026 NONCE CAPITAL LLC",
       "links": [
         {
           "text": "Nonce",
@@ -14257,10 +14252,10 @@
   "158c013abd45e02c7964e613": {
     "project_name": "Tornado Cash",
     "url": "https://tornadocash.eth.limo/",
-    "description": "DeFi protokolü. Kategori: Privacy. TVL: $527,160,347. Chain: Multi-Chain. DeFiLlama symbol alanı: TORN.",
+    "description": "DeFi protokolü. Kategori: Privacy. TVL: $478,866,241. Chain: Multi-Chain. DeFiLlama symbol alanı: TORN.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 527160347,
+    "tvl_usd": 478866241,
     "chain": "Multi-Chain",
     "category": "Privacy",
     "defillama_symbol": "TORN",
@@ -14884,10 +14879,10 @@
   "fd51c63ff87875d75f2486c6": {
     "project_name": "PancakeSwap AMM V3",
     "url": "https://pancakeswap.finance/swap",
-    "description": "DeFi protokolü. Kategori: Dexs. TVL: $560,857,655. Chain: Multi-Chain. DeFiLlama symbol alanı: CAKE.",
+    "description": "DeFi protokolü. Kategori: Dexs. TVL: $533,443,292. Chain: Multi-Chain. DeFiLlama symbol alanı: CAKE.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 560857655,
+    "tvl_usd": 533443292,
     "chain": "Multi-Chain",
     "category": "Dexs",
     "defillama_symbol": "CAKE",
@@ -15190,10 +15185,10 @@
   "01280062e046de93e4f1ba73": {
     "project_name": "Hyperliquid Earn",
     "url": "https://app.hyperliquid.xyz/earn",
-    "description": "DeFi protokolü. Kategori: Lending. TVL: $1,441,432,209. Chain: Hyperliquid L1. DeFiLlama symbol alanı: HYPE.",
+    "description": "DeFi protokolü. Kategori: Lending. TVL: $1,383,530,106. Chain: Hyperliquid L1. DeFiLlama symbol alanı: HYPE.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 1441432209,
+    "tvl_usd": 1383530106,
     "chain": "Hyperliquid L1",
     "category": "Lending",
     "defillama_symbol": "HYPE",
@@ -15491,10 +15486,10 @@
   "f28587f2ca8b770c0536284b": {
     "project_name": "RocketSwap Anubis V2",
     "url": "",
-    "description": "DeFi protokolü. Kategori: Dexs. TVL: $418,067,741. Chain: Anubis. DeFiLlama symbol alanı: -.",
+    "description": "DeFi protokolü. Kategori: Dexs. TVL: $418,432,537. Chain: Anubis. DeFiLlama symbol alanı: -.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 418067741,
+    "tvl_usd": 418432537,
     "chain": "Anubis",
     "category": "Dexs",
     "defillama_symbol": "-",
@@ -15911,10 +15906,10 @@
   "a208f9d18bf477c86114dae7": {
     "project_name": "Mantle Bridge",
     "url": "https://app.mantle.xyz/bridge",
-    "description": "DeFi protokolü. Kategori: Canonical Bridge. TVL: $295,689,903. Chain: Ethereum. DeFiLlama symbol alanı: MNT.",
+    "description": "DeFi protokolü. Kategori: Canonical Bridge. TVL: $272,236,172. Chain: Ethereum. DeFiLlama symbol alanı: MNT.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 295689903,
+    "tvl_usd": 272236172,
     "chain": "Ethereum",
     "category": "Canonical Bridge",
     "defillama_symbol": "MNT",
@@ -15987,10 +15982,10 @@
   "d59c0e003bd502f5daa2b606": {
     "project_name": "Kelp",
     "url": "https://kerneldao.com/kelp/restake/",
-    "description": "DeFi protokolü. Kategori: Liquid Restaking. TVL: $503,232,424. Chain: Ethereum. DeFiLlama symbol alanı: KERNEL.",
+    "description": "DeFi protokolü. Kategori: Liquid Restaking. TVL: $454,413,948. Chain: Ethereum. DeFiLlama symbol alanı: KERNEL.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 503232424,
+    "tvl_usd": 454413948,
     "chain": "Ethereum",
     "category": "Liquid Restaking",
     "defillama_symbol": "KERNEL",
@@ -16023,10 +16018,10 @@
   "310efc21ca6a5f8d8acca1fe": {
     "project_name": "Tydro",
     "url": "https://tydro.com/",
-    "description": "DeFi protokolü. Kategori: Lending. TVL: $534,593,386. Chain: Ink. DeFiLlama symbol alanı: -.",
+    "description": "DeFi protokolü. Kategori: Lending. TVL: $504,347,924. Chain: Ink. DeFiLlama symbol alanı: -.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 534593386,
+    "tvl_usd": 504347924,
     "chain": "Ink",
     "category": "Lending",
     "defillama_symbol": "-",
@@ -16164,10 +16159,10 @@
   "c8989218feffc2673e2597a2": {
     "project_name": "M0",
     "url": "https://www.m0.org/",
-    "description": "DeFi protokolü. Kategori: Stablecoin Issuer. TVL: $292,822,067. Chain: Ethereum. DeFiLlama symbol alanı: POWER.",
+    "description": "DeFi protokolü. Kategori: Stablecoin Issuer. TVL: $292,814,483. Chain: Ethereum. DeFiLlama symbol alanı: POWER.",
     "source": "DeFiLlama",
     "source_type": "protocol_discovery",
-    "tvl_usd": 292822067,
+    "tvl_usd": 292814483,
     "chain": "Ethereum",
     "category": "Stablecoin Issuer",
     "defillama_symbol": "POWER",
